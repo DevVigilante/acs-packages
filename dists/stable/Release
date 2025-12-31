@@ -1,9 +1,9 @@
 Codename: termux
 Version: 1
-Architectures: i686 aarch64 x86_64 all arm
+Architectures: aarch64 i686 x86_64 all arm
 Description: stable repository
 Suite: stable
-Date: Wed, 31 Dec 2025 15:08:38 UTC
+Date: Wed, 31 Dec 2025 17:39:38 UTC
 Components: main
 MD5Sum:
  22c51eba8205d876422bb6c4cf1fc7c9 69107 main/binary-aarch64/Packages

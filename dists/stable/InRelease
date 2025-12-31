@@ -3,10 +3,10 @@ Hash: SHA256
 
 Codename: termux
 Version: 1
-Architectures: i686 aarch64 x86_64 all arm
+Architectures: aarch64 i686 x86_64 all arm
 Description: stable repository
 Suite: stable
-Date: Wed, 31 Dec 2025 15:08:38 UTC
+Date: Wed, 31 Dec 2025 17:39:38 UTC
 Components: main
 MD5Sum:
  22c51eba8205d876422bb6c4cf1fc7c9 69107 main/binary-aarch64/Packages
@@ -94,8 +94,8 @@ SHA512:
  0ec428f59bb32c88e419250c7f4664d5490056c52c31895435b3a2b7c69eac5faae9842336dadc25363605bf2951dc778027618fd38e28bcadf6ba1d6fe2590f 1426234 main/Contents-arm
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYIAB0WIQTikL/p3+LPafj/Wtw5mzUr+ookOAUCaVU8ewAKCRA5mzUr+ook
-OCdiAP9LkpbOOqbTHtBBkXXGzM+be5Vc2lqD/PDBsjVVFdkMEQEA5eCVJkuVUtZC
-vqJunmGlPAOD+ZOjJCDA+/ioyG0dEQU=
-=a3Dw
+iHUEARYIAB0WIQTikL/p3+LPafj/Wtw5mzUr+ookOAUCaVVf3wAKCRA5mzUr+ook
+OKKLAQDovzktTy8liaYfPPfbjDu4PirpkR4p6ZncCsL+Mdo1AgEA3MM06y/yIYGi
+zeJvvLVy5qh8OtEfJlDOhcbggWOawwo=
+=+Cdc
 -----END PGP SIGNATURE-----
