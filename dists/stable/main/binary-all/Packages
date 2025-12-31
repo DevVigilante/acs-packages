@@ -1,0 +1,139 @@
+Package: ca-certificates-java
+Architecture: all
+Installed-Size: 208
+Maintainer: @termux
+Version: 1:2025.12.02
+Homepage: https://curl.se/docs/caextract.html
+Depends: ca-certificates (= 1:2025.12.02)
+Description: Common CA certificates (java keystore format)
+Filename: dists/stable/main/binary-all/ca-certificates-java_1:2025.12.02_all.deb
+Size: 113824
+MD5Sum: cf1987edf39517a107b25e5979408f25
+SHA1: 25f271d5ba633ef883121146541cfc9a4ef122c0
+SHA256: 1651de258510ce4979391a38a692a2261bb499dd40c1a2915f012f26f1fd3c31
+SHA512: fd08dab04f353147ba3974fdce0ceb9c3f7d0de4e9dce73967b2e0662b595ddf53a7d8a56b18b53367c86cdc213fbd98160f40f58e4e28895d719810597d5b57
+
+Package: ca-certificates
+Architecture: all
+Installed-Size: 264
+Maintainer: @termux
+Version: 1:2025.12.02
+Homepage: https://curl.se/docs/caextract.html
+Description: Common CA certificates
+Filename: dists/stable/main/binary-all/ca-certificates_1:2025.12.02_all.deb
+Size: 124236
+MD5Sum: 0adb92e4eb1b43fd80443b8257d1ff95
+SHA1: a05a0220567780224d9bbc10b2c9c0ce6b40999f
+SHA256: c88d347d1601f1b8aeb5e2d921c2782c6b4e869443d3743bf55dac2671d42fe8
+SHA512: a81d6bd564c37257a4260406386498e63f14a74c9020b4c07313190dbe2c816b03b66abf2aeebf61777338af6d75916a8e98598372bdc6ea498b8b74de002c0b
+
+Package: python-ensurepip-wheels
+Architecture: all
+Installed-Size: 1840
+Maintainer: @termux
+Version: 3.12.12
+Homepage: https://python.org/
+Depends: python (= 3.12.12)
+Breaks: python (<< 3.11.1-3)
+Replaces: python (<< 3.11.1-3)
+Description: Wheels for Python ensurepip
+Filename: dists/stable/main/binary-all/python-ensurepip-wheels_3.12.12_all.deb
+Size: 1801592
+MD5Sum: 7802051fb9623cf46fb554ebec05beb0
+SHA1: 321d1dfa1d6a070c46134812498095cb7811cfb4
+SHA256: a45c9495579cc6946efb18a25575bbbce6d6a290c6f784d3caf70bd85014ffbc
+SHA512: 636c0c44e75bbba0028616dbc74d32048ebc991a147dc11b86c2e66dbad300d88ac988ee5ba83975753e62835a5846801ba339f683a1be2bdc79e9fa54cb222d
+
+Package: python-xcbgen
+Architecture: all
+Installed-Size: 444
+Maintainer: @termux
+Version: 1.17.0-1
+Homepage: https://xcb.freedesktop.org/
+Depends: xcb-proto (= 1.17.0-1)
+Breaks: xcb-proto (<< 1.15.2)
+Recommends: python
+Replaces: xcb-proto (<< 1.15.2)
+Description: The xcbgen Python module
+Filename: dists/stable/main/binary-all/python-xcbgen_1.17.0-1_all.deb
+Size: 44568
+MD5Sum: b9da4df0e504b471513141e97eb1eab7
+SHA1: ef2b05d8fbc01f66a62bfabb230f1f2ed3786c2c
+SHA256: b4f99ce56c9142a776e2aaef1923919d2cb89a1e02233d896c8165844ea29497
+SHA512: e61255450f48bffec30dc550a504da7ff09968e9fb2c623bc0cf2ddf6cd7cc6e8cbbecf1caa1488261796b4b395d02f69c10033f79264123084f57efd5754891
+
+Package: ttf-dejavu
+Architecture: all
+Installed-Size: 10108
+Maintainer: @termux
+Version: 2.37-8
+Homepage: https://dejavu-fonts.github.io/
+Description: Font family based on the Bitstream Vera Fonts with a wider range of characters
+Filename: dists/stable/main/binary-all/ttf-dejavu_2.37-8_all.deb
+Size: 2460084
+MD5Sum: 74a0edb076d18b0cd2629ed06e91972f
+SHA1: 60af5a8128d5987f2f398c853e266d25d70cd4bf
+SHA256: 46ac8d3cd1a83bcfece095939d06f282546fdd99c771cf0382f0b3debdfa768c
+SHA512: ea39ce96a9c9f840ed5734d369fc051522c7974a0127a303db0094c2d59d59fa8bcdb0bdb3e5e280753e56ce7048a9426122308810e6a48b013b74ff401814c7
+
+Package: xcb-proto
+Architecture: all
+Installed-Size: 812
+Maintainer: @termux
+Version: 1.17.0-1
+Homepage: https://xcb.freedesktop.org/
+Conflicts: xcbproto
+Replaces: xcbproto
+Description: XML-XCB protocol descriptions
+Filename: dists/stable/main/binary-all/xcb-proto_1.17.0-1_all.deb
+Size: 78632
+MD5Sum: b88ca2af716f4642fe55f2d717e9d379
+SHA1: 81303a6e9fbeb495eff6355542fc2fe2b94b5613
+SHA256: 3e49cf016c24dc73bffa23f2e245dca41ff0271b2a5ccbead860bed7afeb65dc
+SHA512: 41351ba5a6190ee3762412b24b3386548275bd22104a8e679b617d46f7d64ce8736cc93148b0716871f32717bd3bf01bf35171225e134c56cc07a104c9a2fbb9
+
+Package: xorg-util-macros
+Architecture: all
+Installed-Size: 144
+Maintainer: @termux
+Version: 1.20.2
+Homepage: https://xorg.freedesktop.org/
+Description: X.Org Autotools macros
+Filename: dists/stable/main/binary-all/xorg-util-macros_1.20.2_all.deb
+Size: 21956
+MD5Sum: d0e1a1f41ba2a3bfee7000e7bf1c0e90
+SHA1: fccb0270bc39ef78ccf51b4c4311336f5f2d2ecd
+SHA256: 5657d608931332953dc453044e75ffbc23e0a147a77aba450dea55872eddffed
+SHA512: b8016ec49194c0a21b3912f4014c99d5c00eeafdea34edcc310695f976dc0cdbb7e6f78b4c2e01ee9e8d069a42f33b3962a76d5a939535cc3eae0bcc102afef4
+
+Package: xorgproto
+Architecture: all
+Installed-Size: 2292
+Maintainer: @termux
+Version: 2025.1
+Homepage: https://xorg.freedesktop.org/
+Depends: xorg-util-macros
+Conflicts: x11-proto
+Replaces: x11-proto
+Description: X.Org X11 Protocol headers
+Filename: dists/stable/main/binary-all/xorgproto_2025.1_all.deb
+Size: 249732
+MD5Sum: 1ff56494fd7ef4b4441a5a5608c6fea6
+SHA1: ff854c4e94605df48399acb5e435561f8867ad73
+SHA256: 83339bbba714631e10905a5bf522fccde0ef9075dcd769d6df2d1638256afdd5
+SHA512: 9fecf40ad6adf61f9cc07b6e97d1386bbde0e72ecf29a1af26153376b06d731fede1a2206124cb443a450e4911b196ba7ef0c14020f54850453579656ca42182
+
+Package: xtrans
+Architecture: all
+Installed-Size: 296
+Maintainer: @termux
+Version: 1.6.0
+Homepage: https://xorg.freedesktop.org/
+Description: X transport library
+Filename: dists/stable/main/binary-all/xtrans_1.6.0_all.deb
+Size: 39896
+MD5Sum: c5efeae0e2824c132f89eef0759d2336
+SHA1: 50da106e80c5a82b6c9acb4b642f6f309d5838e4
+SHA256: a10eff7a4c8eee5d95959fbd472e681fde95e22c7b96a6b2df20b6df8ba4add9
+SHA512: 73fb13702028a302183e18d16761e5838d7a0656256e3425d92c06adabf491e0fe92053d8315a0ebc41615ae65fd03bc4166048b5a7db494692edfc80f3cc88a
+

@@ -1,0 +1,1614 @@
+Package: brotli
+Architecture: i686
+Installed-Size: 1056
+Maintainer: @termux
+Version: 1.2.0
+Homepage: https://github.com/google/brotli
+Breaks: brotli-dev
+Replaces: brotli-dev
+Description: lossless compression algorithm and format (command line utility)
+Filename: dists/stable/main/binary-i686/brotli_1.2.0_i686.deb
+Size: 337272
+MD5Sum: ab74787ca293a797c0f5e5bafd4c6769
+SHA1: 909fd0391ead8949440856f7b70614a4961f04b4
+SHA256: fef5b034b3199690ebb8dc465160b195e5d1dba83230838dd4e07fcd3636ff2e
+SHA512: e62c14d437ac0de429bf5958ad51a727961705e616509dfc6324a01ed4c38582ee6f229bb4f5d56990aecfe82ce03548f0fd900fa66a763f91069ba64f7020c4
+
+Package: bzip2
+Architecture: i686
+Installed-Size: 120
+Maintainer: @termux
+Version: 1.0.8-8
+Homepage: http://www.bzip.org/
+Essential: yes
+Depends: libbz2 (= 1.0.8-8)
+Description: Tools for working with bzip2 compression
+Filename: dists/stable/main/binary-i686/bzip2_1.0.8-8_i686.deb
+Size: 26784
+MD5Sum: d62a8cdc67440ae7239b70e36cbdeae0
+SHA1: e4f301a5058a77aa1ae823eb3cfb176d1c163e9c
+SHA256: f4fee5670e534ef5da0d016be53945bccc7323e991e8741344e34ea901a5a3ea
+SHA512: 94af4520ca8bb5e1d9189ec0bf7c52fea8c7a70748cf5ac86e0d9c9dcfb27caafee6c3ce99eb7a7bd2d13ad447d953498a717704e69688040bf3a46b72378053
+
+Package: fontconfig-static
+Architecture: i686
+Installed-Size: 420
+Maintainer: @termux
+Version: 2.17.1-1
+Homepage: https://www.freedesktop.org/wiki/Software/fontconfig/
+Depends: fontconfig (= 2.17.1-1)
+Description: Static libraries for fontconfig
+Filename: dists/stable/main/binary-i686/fontconfig-static_2.17.1-1_i686.deb
+Size: 120588
+MD5Sum: 8bb9281e46bf0e43d9659eb60fb71373
+SHA1: 68bb4dc5c113796908c788c4175e084708d84f76
+SHA256: 993a92da81fa7d5c426f7ad782efaf140dc395fb053b425ebbf5b730b8666858
+SHA512: cb74785c0103ecac6576717cf8dc52bec1348492905559f01c83ec180097d650004ba7d6a7d34b61170bd7a51b3d976941254ab3cf68bb4e3c742547650abd41
+
+Package: fontconfig-utils
+Architecture: i686
+Installed-Size: 108
+Maintainer: @termux
+Version: 2.17.1-1
+Homepage: https://www.freedesktop.org/wiki/Software/fontconfig/
+Depends: fontconfig (= 2.17.1-1)
+Description: Fontconfig binaries
+Filename: dists/stable/main/binary-i686/fontconfig-utils_2.17.1-1_i686.deb
+Size: 14016
+MD5Sum: 7deec91a2c07d3d8b918b48290b003e5
+SHA1: 12dc8aee5879ad2951fbe1d83a754e2145264cd2
+SHA256: 8059881cc96b4c61c36d2805415b8c1a2a56d249b3aea7962ea9ddced65ab988
+SHA512: 39379c83a532e956b8d72df4161fd855301d353e1e54134a479525c0bfc96fe20f40c8e6cb443bcb47cdcfcfc152c7816bcdfabe9df671e66a0df70735920bb4
+
+Package: fontconfig
+Architecture: i686
+Installed-Size: 700
+Maintainer: @termux
+Version: 2.17.1-1
+Homepage: https://www.freedesktop.org/wiki/Software/fontconfig/
+Breaks: fontconfig-dev
+Depends: freetype, libexpat, ttf-dejavu
+Replaces: fontconfig-dev
+Description: Library for configuring and customizing font access
+Filename: dists/stable/main/binary-i686/fontconfig_2.17.1-1_i686.deb
+Size: 127712
+MD5Sum: 52ce82276a3dbf5221101a49a0e1ccc1
+SHA1: 584a564ae10615412cd7ac5c87fc564d608820b0
+SHA256: 0f0741f8507e8628e9dbc6d89833924582efad46138e0a07b77348b1dfbc98b5
+SHA512: 93db655878fe6eb351bab401248268669ef3f5319cdb40d95dda0f1b414c1c05657df44c5fc8600dd7a71076f1e99395e6d2bab13e263fa2ea312ed3b18243a7
+
+Package: freetype-static
+Architecture: i686
+Installed-Size: 836
+Maintainer: @termux
+Version: 2.14.1
+Homepage: https://www.freetype.org
+Depends: freetype (= 2.14.1)
+Description: Static libraries for freetype
+Filename: dists/stable/main/binary-i686/freetype-static_2.14.1_i686.deb
+Size: 313352
+MD5Sum: ad558b1edb9e80d47c35259a596411da
+SHA1: 5d10ab746170cc03daf3ec8d3e9d1c8c16169f93
+SHA256: 0f5595779bf6ed885f98eb20bb1810b8bc653e7072b29526d0317f2121f92954
+SHA512: c671a9635dc6f8f8f1717a20fca70ca1be4bdc8480c3a7b496c79aff959aaf62e46a7fcfa010ccb8fb56a52bd8b68390f297f1ece610962c1d3b5f6112eb3b4e
+
+Package: freetype
+Architecture: i686
+Installed-Size: 1712
+Maintainer: @termux
+Version: 2.14.1
+Homepage: https://www.freetype.org
+Breaks: freetype-dev
+Depends: brotli, libbz2, libpng, zlib
+Replaces: freetype-dev
+Description: Software font engine capable of producing high-quality output
+Filename: dists/stable/main/binary-i686/freetype_2.14.1_i686.deb
+Size: 434236
+MD5Sum: 76ccadd4aa7e4d4916baa025d0ea6ae3
+SHA1: 732ba9071a01347cbc3159e00172e2d216d7e05a
+SHA256: f49b16ee03ca2c5b20b5bd9167acbc1535c5964c15d53329b5c065146139a312
+SHA512: eb0ee04d713b50808e852513b522d178a94ec33dccb78fd772c9839e135db65df0fc9a213f2f91a25789c4ccfc2a4f0e7d63c2d24f2c8c7fcbb686be2bcc16b1
+
+Package: gdbm-static
+Architecture: i686
+Installed-Size: 152
+Maintainer: @termux
+Version: 1.26-1
+Homepage: https://www.gnu.org.ua/software/gdbm/
+Depends: gdbm (= 1.26-1)
+Description: Static libraries for gdbm
+Filename: dists/stable/main/binary-i686/gdbm-static_1.26-1_i686.deb
+Size: 33616
+MD5Sum: b21a3faeb069f3cd07e0db8d9696a4aa
+SHA1: c5b15106d5f22f3637c7d4a4bf48c1ce71600b4a
+SHA256: 290bb14b5f01469f0d818c8a5c2cbcd40982e332716cc5736b2a4f9110eda772
+SHA512: 7fdada8a29ed5b10b94dc0e5553198f760285a1f2471c76a34e24dd36ace64f330b76c76f4f509c69072ab59c3f68526fa2ac44411952e6377e2a8e0cd604eb1
+
+Package: gdbm
+Architecture: i686
+Installed-Size: 560
+Maintainer: @termux
+Version: 1.26-1
+Homepage: https://www.gnu.org.ua/software/gdbm/
+Breaks: gdbm-dev
+Depends: readline
+Replaces: gdbm-dev
+Description: Library of database functions that use extensible hashing
+Filename: dists/stable/main/binary-i686/gdbm_1.26-1_i686.deb
+Size: 155396
+MD5Sum: 51abcb7ff95e28b36da5e1eb20f0b0e3
+SHA1: e6e95a2a55dc7262c4543bfb1d856f08eb50584d
+SHA256: e7f4e2c015b64239cbff5a11308f06e89aa0e3bb45b2b1009fbed34e8ad91394
+SHA512: 2f720266607a434f3312bd75e59e557ef5f15bb71399dbda7b42f6b2e3adfaae244fa2605bfc765ba4ea5a57887d86b1e15b66367e16db0af042a04fdb78cc5c
+
+Package: gnupg
+Architecture: i686
+Installed-Size: 5356
+Maintainer: @termux
+Version: 2.5.11
+Homepage: https://www.gnupg.org/
+Depends: libassuan, libbz2, libgcrypt, libgnutls, libgpg-error, libksba, libnpth, libsqlite, readline, pinentry, resolv-conf, zlib
+Conflicts: gnupg2 (<< 2.2.9-1), dirmngr (<< 2.2.17-1)
+Replaces: gnupg2 (<< 2.2.9-1), dirmngr (<< 2.2.17-1)
+Suggests: scdaemon
+Description: Implementation of the OpenPGP standard for encrypting and signing data and communication
+Filename: dists/stable/main/binary-i686/gnupg_2.5.11_i686.deb
+Size: 1480056
+MD5Sum: f6eb9e447b89d060bbb4c83ade5e994a
+SHA1: 676e0450676a386974fd20795e9be80eb9056e36
+SHA256: 797e12ef03ea95aa6e025b4fa875119005bd800b46fb9df2c23f7b0e4955b315
+SHA512: 12d46e614ebbd69f79a7fe3f4368675cde9c6b7464c688a047d5d6106f22dfa7d0fcf0eaf0dee79a797a1f80b4ed40fde1d52d6c094e4a98b030055c9732c3d1
+
+Package: gnutls
+Architecture: i686
+Installed-Size: 868
+Maintainer: @termux
+Version: 3.8.10
+Homepage: https://www.gnutls.org/
+Depends: libgnutls (= 3.8.10)
+Description: Commandline utilities for interfacing with the gnutls library
+Filename: dists/stable/main/binary-i686/gnutls_3.8.10_i686.deb
+Size: 185404
+MD5Sum: 10517a75ae719afd7f151f8b59c5e57a
+SHA1: dd7ab2d76e210be4d894fdc69ad68b88be7cd200
+SHA256: 6885b038ef45f27f9a4dd7892edb0db1e5cddd750bc45a1ff38dacb42569859e
+SHA512: cd6a206cd42d896ee7a4799b02b9ef7d4a7007a9e98edac1bb1ad73b59dc89cf95556a57d332637778bffd6c326487cd9d31fec07b81a08cd547fce197b3e059
+
+Package: gpgv
+Architecture: i686
+Installed-Size: 508
+Maintainer: @termux
+Version: 2.5.11
+Homepage: https://www.gnupg.org/
+Depends: libassuan, libbz2, libgcrypt, libgpg-error, libnpth, zlib
+Description: GNU privacy guard - signature verification tool
+Filename: dists/stable/main/binary-i686/gpgv_2.5.11_i686.deb
+Size: 202980
+MD5Sum: 449036a54c504e5451bbb960c7a12717
+SHA1: c4a47a2137827ec0ed53624822aa11cd92ab5340
+SHA256: 13fff8998527079b95b7a566ef08b824898b51cc740c0131d45c8fc3cf595882
+SHA512: 0d487c9d9542c2e7b7fea2d2bc3172f81a02f593a66568b5431835555c02da775a908db15012d4b5b6f06fbf24be4d561063c4ae00b96fa1739b039c216188da
+
+Package: iconv
+Architecture: i686
+Installed-Size: 56
+Maintainer: @termux
+Version: 1.18-1
+Homepage: https://www.gnu.org/software/libiconv/
+Depends: libiconv (= 1.18-1)
+Description: Utility converting between different character encodings
+Filename: dists/stable/main/binary-i686/iconv_1.18-1_i686.deb
+Size: 9992
+MD5Sum: 6c1c53223c2ff08c9e4a672450bce10c
+SHA1: b3b53087bf7ace2ae2d7ae71c5860a8f9a0b633b
+SHA256: e7aa98ac5086970f47c6f10a3076968116a071e87b61cb45f66860767c8431b2
+SHA512: e057c10f437cb7bd3abe872036ca164b4805634d5a71856b2bf4d603a6793ebd083a1175538d4efad825b36b8bc19a7ab8969b6b2af6407a931397b88f42e49e
+
+Package: libandroid-posix-semaphore-static
+Architecture: i686
+Installed-Size: 32
+Maintainer: @termux
+Version: 0.1-4
+Homepage: https://man7.org/linux/man-pages/man7/sem_overview.7.html
+Depends: libandroid-posix-semaphore (= 0.1-4)
+Description: Static libraries for libandroid-posix-semaphore
+Filename: dists/stable/main/binary-i686/libandroid-posix-semaphore-static_0.1-4_i686.deb
+Size: 2552
+MD5Sum: 7ad8a696a1f506a48d96717284d5aee9
+SHA1: 04349c2197ce2c0c7f5cc0c6b1a0a0a731f25159
+SHA256: 84fad035e5acf62f0a756259d7fc6c1b66e73727cdb76a00c866540aba533dd2
+SHA512: 052d650c2faf99fbaaccfd03a37f6182685d11a6210b29483cbd1e2bc1d9f6907311dae69264a0582ae230f103aa897c3e8328b132d4ed51146e85c5fad48ca9
+
+Package: libandroid-posix-semaphore
+Architecture: i686
+Installed-Size: 52
+Maintainer: @termux
+Version: 0.1-4
+Homepage: https://man7.org/linux/man-pages/man7/sem_overview.7.html
+Description: Shared library for the posix semaphore system function
+Filename: dists/stable/main/binary-i686/libandroid-posix-semaphore_0.1-4_i686.deb
+Size: 3936
+MD5Sum: 626bb7f58bd1857ed4f64640cb0e973e
+SHA1: b8e1524e661451ac7d64430e6d17cb819ff85de4
+SHA256: 00b1e035eaf2f6eb406cdd635a620fe9c2887b10a6ae4dc32604112d65652b0a
+SHA512: 2e80312509ddd9c750065568de209bfeda39c3f238fb80ab21d6d8c0971b95ec53966cb0665bf150258d7e68c93bef11e518136b1cf7003bada29a0edfed8954
+
+Package: libandroid-support-static
+Architecture: i686
+Installed-Size: 64
+Maintainer: @termux
+Version: 29-1
+Homepage: https://github.com/termux/libandroid-support
+Depends: libandroid-support (= 29-1)
+Description: Static libraries for libandroid-support
+Filename: dists/stable/main/binary-i686/libandroid-support-static_29-1_i686.deb
+Size: 8620
+MD5Sum: 476cebc038610c7b3de5d061388fd7ef
+SHA1: 13e23fab3044435ef50a8017a82d44a5996b2d07
+SHA256: 996c680f698230a5e2c10ad9033659894592f6762bf49e7ad6925c2ed15364ac
+SHA512: 4c4d01f7ef5918b6d7959c30cc8dfe34b30b983539188fc02326ccb982150832286c2cede6fa3bc833dc7b26405925ff4296bbf21c6d8cc565ae20b8e1ce127b
+
+Package: libandroid-support
+Architecture: i686
+Installed-Size: 72
+Maintainer: @termux
+Version: 29-1
+Homepage: https://github.com/termux/libandroid-support
+Essential: yes
+Description: Library extending the Android C library (Bionic) for additional multibyte, locale and math support
+Filename: dists/stable/main/binary-i686/libandroid-support_29-1_i686.deb
+Size: 11124
+MD5Sum: 8b2bcc2cbcf24a7c8931d563783ce172
+SHA1: 785d6a0ec542964c2d34ff123fb9e1e25ec34c63
+SHA256: 531c4f3d6e9ac402135f985cef8959497ba10535d8fcf00310297ed608ec2bfb
+SHA512: 8c5f55fa90dac610d800fb55ae46f458e631fee6d0b29ef285ddeea25ad832e40ef8b246b2466834f84959379abc887faa11bc2c82f387f9258b409b8cdb7bc0
+
+Package: libassuan-static
+Architecture: i686
+Installed-Size: 140
+Maintainer: @termux
+Version: 3.0.2-1
+Homepage: https://www.gnupg.org/related_software/libassuan/
+Depends: libassuan (= 3.0.2-1)
+Description: Static libraries for libassuan
+Filename: dists/stable/main/binary-i686/libassuan-static_3.0.2-1_i686.deb
+Size: 32264
+MD5Sum: 901ecca184eee0a3207acc1a1723b743
+SHA1: 50a7099e602c6cdb895c50f2279482ab46681ab9
+SHA256: 130b7be687a7636b032a80ff2e0d6622c5117fbd68210c86c301ac4285ee6062
+SHA512: 3fa4ab1d4c3312f881ef60ff439e184f94398e6cebf947861aca861e2d91e02406f0088af6cc8407b1b5d92ca5c5b25f00092d874ef26a35a564c534802064ae
+
+Package: libassuan
+Architecture: i686
+Installed-Size: 324
+Maintainer: @termux
+Version: 3.0.2-1
+Homepage: https://www.gnupg.org/related_software/libassuan/
+Breaks: gnupg (<< 2.4.5-3), gpgv (<< 2.4.5-3), gpgme (<< 1.23.2-3), pinentry (<< 1.3.1-1), pinentry-gtk (<< 1.3.1), profanity (<< 0.14.0-3)
+Depends: libgpg-error
+Replaces: libassuan-dev
+Description: Library implementing the Assuan IPC protocol used between most newer GnuPG components
+Filename: dists/stable/main/binary-i686/libassuan_3.0.2-1_i686.deb
+Size: 74544
+MD5Sum: af477104531937c8de2c2d1aa1e56d8d
+SHA1: a0b08a71192d5e3b6e82879656982d04b1e38457
+SHA256: baf5cb21c792af30cf8fb7a6f55c60f24dc7c5a00e725ad32979944ac789973e
+SHA512: 05a27948eed25290324e0b7870b4b765653393c9f1eb1c7f1fed771682c19f8f4a72297fcdf3607f81f56339f2669eac756b9d390a9a687b1749050c37ac3bc5
+
+Package: libbz2
+Architecture: i686
+Installed-Size: 108
+Maintainer: @termux
+Version: 1.0.8-8
+Homepage: http://www.bzip.org/
+Breaks: libbz2-dev
+Essential: yes
+Replaces: libbz2-dev
+Description: BZ2 format compression library
+Filename: dists/stable/main/binary-i686/libbz2_1.0.8-8_i686.deb
+Size: 26288
+MD5Sum: 3c53b32706f93559eb09bfcb76de29ec
+SHA1: 59f35687953b068da47b3f22c0e868f7c45fdfeb
+SHA256: a54f48f9e050df2154e5358d1ba0a83d929dceaedee195c6837c43a6c96a0c99
+SHA512: de34ccc3fc7ad51d97131dec115fca86da61b97314321f7753d7d3c4fc4577f56a2f53322183a7489285f73812eb9bfa4356de81815b06d8fc09d59c1b85592b
+
+Package: libc++
+Architecture: i686
+Installed-Size: 1268
+Maintainer: @termux
+Version: 29
+Homepage: https://libcxx.llvm.org/
+Essential: yes
+Description: C++ Standard Library
+Filename: dists/stable/main/binary-i686/libc++_29_i686.deb
+Size: 365336
+MD5Sum: c0a9ac74b87081a1868b6b1fe38d4246
+SHA1: cd2bcce669c0416cdb99f4c5aa7ea1bfc2ca54a8
+SHA256: b0b5a5177d83fa010d3cd7c5a730fb0df21016f3d56271cc84dec3e8ba5429f9
+SHA512: d8a2ce9433daa9ddad9a98a99290734abedbc44414c11fee5dce77b0e280e674926b31b25187ea37af6412eee581216bf1a81554790410993221a11a5d6582aa
+
+Package: libcrypt
+Architecture: i686
+Installed-Size: 68
+Maintainer: @termux
+Version: 0.2-6
+Homepage: http://michael.dipperstein.com/crypt/
+Breaks: libcrypt-dev
+Depends: openssl
+Replaces: libcrypt-dev
+Description: A crypt(3) implementation
+Filename: dists/stable/main/binary-i686/libcrypt_0.2-6_i686.deb
+Size: 8848
+MD5Sum: 74b769daaa2e4f7bc7e6c11854372856
+SHA1: effabd706131708191968be0e54fdbf5bc54acca
+SHA256: 5d66bff35a0a1f70e0cc731417397c7744387bb7e17c9a67ee6a5eefcfaae7bf
+SHA512: f533ec7aa6d663ee844c6ed1957f7e55320ed53d071ea314dd487f78b5937580bd87974116327077c4b2650b111ec1ea60fe15189770940883650ce35c0cd04b
+
+Package: libevent
+Architecture: i686
+Installed-Size: 1148
+Maintainer: @termux
+Version: 2.1.12-3
+Homepage: https://libevent.org/
+Breaks: libevent-dev
+Replaces: libevent-dev
+Description: Library that provides asynchronous event notification
+Filename: dists/stable/main/binary-i686/libevent_2.1.12-3_i686.deb
+Size: 212704
+MD5Sum: 16f697a8d1f5a4d4b0405c744d64e74b
+SHA1: 0985901467d4f3cbc67f60de96890d10c6a5090d
+SHA256: ea792b174347ba598ef92109f38332a4c9fcacb765920452613e4cafdbfd6203
+SHA512: 3292bcacd5cfd035a5530627d11eeee27f25dcfaf37b4ec8d51c88cc671cb6846612b50c9bd7fcbc99f8f2432b602791c889d80ddd506a948b3d20a795eb5b97
+
+Package: libexpat-static
+Architecture: i686
+Installed-Size: 208
+Maintainer: @termux
+Version: 2.7.3
+Homepage: https://libexpat.github.io/
+Depends: libexpat (= 2.7.3)
+Description: Static libraries for libexpat
+Filename: dists/stable/main/binary-i686/libexpat-static_2.7.3_i686.deb
+Size: 59632
+MD5Sum: 616e35093181bcc1d68028ff0ac94a42
+SHA1: 7d1e9a305cdb112edb4aa4d776e8538cbeb320b8
+SHA256: 50f91c567eb0dc1b8096230c8693f0fcd915e448aae510fe3c9d02ce47d63b68
+SHA512: 143738bb962b08deee7905172a1c2bebeff8634f42908aae07fc297b75cf82b42eb7ea1796c4f1bf48c81ad3cf37f03c3165272fe6c4a99f24f99de4cacf8131
+
+Package: libexpat
+Architecture: i686
+Installed-Size: 384
+Maintainer: @termux
+Version: 2.7.3
+Homepage: https://libexpat.github.io/
+Breaks: libexpat-dev
+Replaces: libexpat-dev
+Description: XML parsing C library
+Filename: dists/stable/main/binary-i686/libexpat_2.7.3_i686.deb
+Size: 95296
+MD5Sum: 51d7a2000c00dd976287cc7afcf5f0e1
+SHA1: f489ec8b18a03cbdc9da0cd4964134275801c597
+SHA256: c3950e39dc3b201d1399252417ae942793d21658bd3887327583b79af7e9d045
+SHA512: bbf1ef505992a1987e495c029fe4013080a1f6f659852b3b7f87ca37b4347d8c79f97471d0f818081b52bf679bd026cadddb05d204b2cab6fb31eaa17aaf46e3
+
+Package: libffi-static
+Architecture: i686
+Installed-Size: 84
+Maintainer: @termux
+Version: 3.4.7-1
+Homepage: https://sourceware.org/libffi/
+Depends: libffi (= 3.4.7-1)
+Description: Static libraries for libffi
+Filename: dists/stable/main/binary-i686/libffi-static_3.4.7-1_i686.deb
+Size: 15432
+MD5Sum: 95f49f7b500f15c1aa537ba4c3734316
+SHA1: 58bb869d1b9e95c336cb5583e9b28e55055b5dd4
+SHA256: bd8e50f1afadfd06db7b01db06359937e25fd0f9246c8fcf01a5d16c254d72a5
+SHA512: f70f7e4cac935e754969632edf84f636135466ba1f651c2a6d13785073086d1c2727faf092fb2f699beb066d5a3a812b79adb7747f8eb41430392a09a42c87b4
+
+Package: libffi
+Architecture: i686
+Installed-Size: 184
+Maintainer: @termux
+Version: 3.4.7-1
+Homepage: https://sourceware.org/libffi/
+Breaks: libffi-dev
+Replaces: libffi-dev
+Description: Library providing a portable, high level programming interface to various calling conventions
+Filename: dists/stable/main/binary-i686/libffi_3.4.7-1_i686.deb
+Size: 30904
+MD5Sum: f00711440d17dcbd7f968fed4fc9170e
+SHA1: 6da6b9be019ef1abb14e963bb2521e600d1f2fe1
+SHA256: 483d80a8a35b1769656c173c3ddd27cce54c54118faf67d4db319dfaad18e667
+SHA512: b6daa4db7ac55f5c43ba6b8ed07339e37dd991c43e4a53ddaf21a71f108af446d32ccda9209cd882b24d1e5ac92e074f455943027a0d0f5d6dc36b76dd3cbe95
+
+Package: libgcrypt-static
+Architecture: i686
+Installed-Size: 1404
+Maintainer: @termux
+Version: 1.11.2-1
+Homepage: https://www.gnu.org/software/libgcrypt/
+Depends: libgcrypt (= 1.11.2-1)
+Description: Static libraries for libgcrypt
+Filename: dists/stable/main/binary-i686/libgcrypt-static_1.11.2-1_i686.deb
+Size: 438704
+MD5Sum: 30b2089cbab6287be84801555ef30b53
+SHA1: 45837b76d328586c4b93228e0b8b51167660996a
+SHA256: 0228fa23e7da3acbd19f0bf07b1ad985d765e9d55b0b7a2dbb25e3c38ca58113
+SHA512: de86d23252df7f3f9ffe661860e69ec5259127b800749a51f8df1d5ecd17569648ef65e3129138f479e417c1d8b8d51d90063c05da274dd76180c3050105145c
+
+Package: libgcrypt
+Architecture: i686
+Installed-Size: 1568
+Maintainer: @termux
+Version: 1.11.2-1
+Homepage: https://www.gnu.org/software/libgcrypt/
+Breaks: libgcrypt-dev
+Depends: libgpg-error
+Replaces: libgcrypt-dev
+Description: General purpose cryptographic library based on the code from GnuPG
+Filename: dists/stable/main/binary-i686/libgcrypt_1.11.2-1_i686.deb
+Size: 487972
+MD5Sum: 537f683027cb693fcd610afb8fd3a2af
+SHA1: eebfaeeed75080cf8c7ec423148928991d2c0124
+SHA256: dafaf2c8368848264941d02c08bb35eff6a0ec34fabc38eb59407fc70a1747b7
+SHA512: 7506983a345c185d9daea48600b5e3d1c765f4b5d75feaab0cdf6c67d45133b0f0a5bac025b102291b04db77190b77f3e81fadf36356a64de77458c024012be9
+
+Package: libgmp-static
+Architecture: i686
+Installed-Size: 972
+Maintainer: @termux
+Version: 6.3.0-2
+Homepage: https://gmplib.org/
+Depends: libgmp (= 6.3.0-2)
+Description: Static libraries for libgmp
+Filename: dists/stable/main/binary-i686/libgmp-static_6.3.0-2_i686.deb
+Size: 216616
+MD5Sum: 4a400d06afcf7654f0a1a168ccaa3169
+SHA1: 195ec785daa778f5ec7f41da2e16294834edab91
+SHA256: 4a145f987ed2590cd7dd35bec5b58b7ae3757064766481e77e19f9d10bdedb36
+SHA512: 709a2c8a41849eda93b5431819fc873b4954b262e488e93469129a28159154d1e4182bb960f2b2dc3d6c1280dfb08469452cf5c52fc69848097147257549c477
+
+Package: libgmp
+Architecture: i686
+Installed-Size: 1200
+Maintainer: @termux
+Version: 6.3.0-2
+Homepage: https://gmplib.org/
+Breaks: libgmp-dev
+Depends: libc++
+Replaces: libgmp-dev
+Description: Library for arbitrary precision arithmetic
+Filename: dists/stable/main/binary-i686/libgmp_6.3.0-2_i686.deb
+Size: 331240
+MD5Sum: 3832e35a1e604b45bd671e396701cb13
+SHA1: b0af67393d1a8697894da72385cc0bdbb575119c
+SHA256: 2f73a26649533bc30e47c3c676265f73a9dea07e37c4b06e3dd866697a6322bc
+SHA512: cc043864c81632239c24839d2afec16410ff6f98b516b8ae44780915a531587f516cfe024367274ced7dd3f64f8fb57e473b85d303aadaf87ee9ff4ff3e016e0
+
+Package: libgnutls-static
+Architecture: i686
+Installed-Size: 2900
+Maintainer: @termux
+Version: 3.8.10
+Homepage: https://www.gnutls.org/
+Depends: libgnutls (= 3.8.10)
+Description: Static libraries for libgnutls
+Filename: dists/stable/main/binary-i686/libgnutls-static_3.8.10_i686.deb
+Size: 784248
+MD5Sum: 43dd0a662956593cebc9f4fb5626213b
+SHA1: 4f1e149d5a9dfceadafb9d596b6520929e20c72a
+SHA256: d8fcbfca08132d597223e567ec1c9a541d124455b8100845633ab4d4e94768bf
+SHA512: 5c36e73309ca5cd7848ce9536b61c7ce38fccbff635d1a722f762db6a6bfa05b2ef408c731872b756a3c05bb6d522e20a6bc1dd4ffca24dc3abd78687da78736
+
+Package: libgnutls
+Architecture: i686
+Installed-Size: 2316
+Maintainer: @termux
+Version: 3.8.10
+Homepage: https://www.gnutls.org/
+Breaks: libgnutls-dev
+Depends: libc++, libgmp, libnettle, ca-certificates, libidn2, libunbound, libunistring, zlib
+Replaces: libgnutls-dev
+Description: Secure communications library implementing the SSL, TLS and DTLS protocols and technologies around them
+Filename: dists/stable/main/binary-i686/libgnutls_3.8.10_i686.deb
+Size: 739640
+MD5Sum: af5a1c9ca1fe8d5f8d9882789b99e1b6
+SHA1: ac70bd1b352a589cc484a41107ae391e45693753
+SHA256: 82c6495b53431c4c12b680b40148a55e92d504811070ea6772dc8a6faf657889
+SHA512: fde1d55a32644038bab1ca39993a2666d72ac8f6bfb7751718625065aa69978c2b355f76fcfbd779b98128bcccddb9e087ca717a1123215430b91fc827792b54
+
+Package: libgpg-error-static
+Architecture: i686
+Installed-Size: 244
+Maintainer: @termux
+Version: 1.55-1
+Homepage: https://www.gnupg.org/related_software/libgpg-error/
+Depends: libgpg-error (= 1.55-1)
+Description: Static libraries for libgpg-error
+Filename: dists/stable/main/binary-i686/libgpg-error-static_1.55-1_i686.deb
+Size: 65972
+MD5Sum: eae69233cc5eb6d7f8aaee4ce3286105
+SHA1: 8456bb5c98535c70ba7359b60c0c6ea91a798d99
+SHA256: e9af2c911c0765e3093f323d477e306e86d4fadb8582ae32ab3a80079eef04fe
+SHA512: c4df5658a88a7dddadb35d1366ca67332a9b82127235803e00d1c82302cff9c526724f164d73144b9802e4378cc523378168a56d92c36ea29120c45a4b52879b
+
+Package: libgpg-error
+Architecture: i686
+Installed-Size: 596
+Maintainer: @termux
+Version: 1.55-1
+Homepage: https://www.gnupg.org/related_software/libgpg-error/
+Breaks: libgpg-error-dev
+Replaces: libgpg-error-dev
+Description: Small library that defines common error values for all GnuPG components
+Filename: dists/stable/main/binary-i686/libgpg-error_1.55-1_i686.deb
+Size: 123400
+MD5Sum: 04cd04929cf47e452078e581fe603189
+SHA1: bd72b3525ca721fb3cf6e64f4675649233ef8b87
+SHA256: be7e1e2b639e33c8b0593e89a1f1d49cbfb1d48c6d59de763197e8c703d2d5f8
+SHA512: 003bb5991d47b4f11eb3051f69a46cfdd22d877888af1c1601047266581178d1bc6067716f61d92f143497f23f9640201e7230aca4385194534fa39f982fc859
+
+Package: libiconv-static
+Architecture: i686
+Installed-Size: 1156
+Maintainer: @termux
+Version: 1.18-1
+Homepage: https://www.gnu.org/software/libiconv/
+Depends: libiconv (= 1.18-1)
+Description: Static libraries for libiconv
+Filename: dists/stable/main/binary-i686/libiconv-static_1.18-1_i686.deb
+Size: 557104
+MD5Sum: 9d28aa38f6216c65e4bc1bf4b5a44483
+SHA1: 858797a79869b30d67214bf6a1a8c6e717fc5c1a
+SHA256: 74d57d0f75b29316c3561b4039f5698f1490ece525bd6793ff99fe4ebdc9ce33
+SHA512: 0d55e2a9ace169feadbb42e08534f21f670af6917c9e5f83c93ca4eabf093aeec1def0c5b345d03fa9822f08f359d88fd4d43448334d2b0737227c5a92ee52a5
+
+Package: libiconv
+Architecture: i686
+Installed-Size: 1212
+Maintainer: @termux
+Version: 1.18-1
+Homepage: https://www.gnu.org/software/libiconv/
+Breaks: libandroid-support (<= 24), libiconv-dev, libandroid-support-dev
+Replaces: libandroid-support (<= 24), libiconv-dev, libandroid-support-dev
+Description: An implementation of iconv()
+Filename: dists/stable/main/binary-i686/libiconv_1.18-1_i686.deb
+Size: 565316
+MD5Sum: e26c70f8806cc6abdc09f1c30e078bfc
+SHA1: 275bfd4d9d6ccd74141c25737b55301ab604af53
+SHA256: 8f3fd7adb532da33283e94c1a1c62479c0f5167088822805c6b32c18b1a3016b
+SHA512: 82cc097180edba257abe52cb212ad4b7095dd26cd523ffd088c83a37d74d11d1592b17f7b54c89782e7cf607a4444a560243e30fd52fc7cb8e0aef5ac793b622
+
+Package: libidn2-static
+Architecture: i686
+Installed-Size: 268
+Maintainer: @termux
+Version: 2.3.8-1
+Homepage: https://www.gnu.org/software/libidn/#libidn2
+Depends: libidn2 (= 2.3.8-1)
+Description: Static libraries for libidn2
+Filename: dists/stable/main/binary-i686/libidn2-static_2.3.8-1_i686.deb
+Size: 72932
+MD5Sum: 5929c9c4e08c1b89cb085a29eaabe160
+SHA1: 2e739c6b23e01806d95e7adca27f21c74bded1c8
+SHA256: 4aed96036ca796dfdedc17b2302e8a4e19fbcf231ff84c192ca3746861c94453
+SHA512: d4819cef34fb6d3e03262910b91911acfd8b033b0e8b41a1eef5903470931df9b36853ae94a330f5edea1dd7953711bed822f4e9e176482587b897fb84e44af2
+
+Package: libidn2
+Architecture: i686
+Installed-Size: 420
+Maintainer: @termux
+Version: 2.3.8-1
+Homepage: https://www.gnu.org/software/libidn/#libidn2
+Breaks: libidn2-dev
+Depends: libandroid-support, libiconv, libunistring
+Replaces: libidn2-dev
+Description: Free software implementation of IDNA2008, Punycode and TR46
+Filename: dists/stable/main/binary-i686/libidn2_2.3.8-1_i686.deb
+Size: 105964
+MD5Sum: ddd3c39bccae99817ecffa2e7f7c3833
+SHA1: 4521dba24394587c0756daa42d1a3d2a684b9067
+SHA256: 890cd89e560a270294c3d2052755645f0bdd07b2b1f6ec00a025384bc39f38a6
+SHA512: b7e4625d51fc5d28f318e8e4e638cc1a09a39dac6cd6247ebcbdd8a77f890c2aa0a330437d0163046d5744ca184d81bb651312d425fe3f4ae4062becdc7feb28
+
+Package: libksba-static
+Architecture: i686
+Installed-Size: 344
+Maintainer: @termux
+Version: 1.6.7-2
+Homepage: https://gnupg.org/related_software/libksba/
+Depends: libksba (= 1.6.7-2)
+Description: Static libraries for libksba
+Filename: dists/stable/main/binary-i686/libksba-static_1.6.7-2_i686.deb
+Size: 93972
+MD5Sum: 5b6afe21b41551e08e3fb85385b7f959
+SHA1: 796faaadeb0d58cc8a3ef7dee74b77e00a024b6b
+SHA256: 76442c16f29d3947bad2adc20e0936a64266b83599ac05317aed58bd0913c0fb
+SHA512: 56215048e281cbf3c72cde420235eb6858ad47092c3c32496e53d6c963aa1bdd38eda83b35c88008ded83dc8884d8e2b7646bf16865d70926963fda8984b4134
+
+Package: libksba
+Architecture: i686
+Installed-Size: 408
+Maintainer: @termux
+Version: 1.6.7-2
+Homepage: https://gnupg.org/related_software/libksba/
+Breaks: libksba-dev
+Depends: libgpg-error
+Replaces: libksba-dev
+Description: Library for using X.509 certificates and CMS (Cryptographic Message Syntax) easily accessible
+Filename: dists/stable/main/binary-i686/libksba_1.6.7-2_i686.deb
+Size: 112496
+MD5Sum: 6ee1763b754cd24b24b73a7fbfb0fd79
+SHA1: e53a7f29e2921553de181b0d332ea0a3f6b37c2c
+SHA256: c8b6687ac825386a9e8c859ae1619afac26e0560009ab69fc9623b90fd12942b
+SHA512: ef263f95c7ec5e1e6f5a36049f17d84b95395ed499a83273dea9aff922c0e8e68978266a80b7cda7194bf7f626b8b6d8c95d23ef2f68a6e3ebcbe54eba8ee28d
+
+Package: liblzma-static
+Architecture: i686
+Installed-Size: 316
+Maintainer: @termux
+Version: 5.8.2
+Homepage: https://tukaani.org/xz/
+Depends: liblzma (= 5.8.2)
+Description: Static libraries for liblzma
+Filename: dists/stable/main/binary-i686/liblzma-static_5.8.2_i686.deb
+Size: 96248
+MD5Sum: a43265fa96f8611d6b9390cf5448ecb6
+SHA1: 5b90e501378ec366b9f553bdc5d5ef23dd66eb76
+SHA256: 4bd703fe448f0bb9a5da9d9d99d684cf7005c2c5951e56fb4e37d65ba538d92f
+SHA512: f47e36a33fc5137025cfb40e2280b4b26c0ac49f9a8b2c06e387fe43e505171df5d66fb3293f041484b7f6c701636c6498b343df14dd67fd4a4c4f7f52953940
+
+Package: liblzma
+Architecture: i686
+Installed-Size: 872
+Maintainer: @termux
+Version: 5.8.2
+Homepage: https://tukaani.org/xz/
+Breaks: liblzma-dev
+Essential: yes
+Replaces: liblzma-dev
+Description: XZ-format compression library
+Filename: dists/stable/main/binary-i686/liblzma_5.8.2_i686.deb
+Size: 202088
+MD5Sum: 5a50d5986b8437f26c0cb65823ddf2d4
+SHA1: 0dbdc935c63c0c92746a2b8ac043971d6d558773
+SHA256: 764a2a41a5439756fa18f9fb4454c57abe4c6070fabca27b9facc35ec11a8aec
+SHA512: d1f94be87200ab6ecb9474bc3bd16b7b426994692bf5899abfbe4ade8208b8269c9a3a8b9bba991f54cb24f9a767d7126b2795cd1cce6e3658daff3c1d9065e3
+
+Package: libnettle-static
+Architecture: i686
+Installed-Size: 2544
+Maintainer: @termux
+Version: 3.10.2-1
+Homepage: https://www.lysator.liu.se/~nisse/nettle/
+Depends: libnettle (= 3.10.2-1)
+Description: Static libraries for libnettle
+Filename: dists/stable/main/binary-i686/libnettle-static_3.10.2-1_i686.deb
+Size: 613676
+MD5Sum: 32b0dbb55e15eb500293ddf0b79d7785
+SHA1: 6a6d91819694917ed7e7c47f53c85cb80b06863f
+SHA256: 7fb22df3203f4b241dfa3edac2a4e186447a6139a8687252e00467c1679f3f9f
+SHA512: f0003dda8587fb83ebf39a57a64a2a82b37d75d7726f0a6f8c85247bb087650a3e9bb82cc0985dc474fa1978d309ad0e725575f8a09971d09e17006973d0c7cf
+
+Package: libnettle
+Architecture: i686
+Installed-Size: 1388
+Maintainer: @termux
+Version: 3.10.2-1
+Homepage: https://www.lysator.liu.se/~nisse/nettle/
+Breaks: libnettle-dev
+Depends: libgmp
+Replaces: libnettle-dev
+Description: Cryptographic library that is designed to fit easily in more or less any context
+Filename: dists/stable/main/binary-i686/libnettle_3.10.2-1_i686.deb
+Size: 402268
+MD5Sum: bc58a9a37bd3723cec9076c66067043b
+SHA1: ea65cc5035026625462de7025465c83cfd661c1b
+SHA256: 58d7361cb3b581c8521d952f8e8e77bcebc704b84103ca3b0e945549bb296be1
+SHA512: 24ec4b0480350e1208250d5613d76580e650a1e3a70bb42dc5d9cc410e36af5b1555915f21361ece291d9a8dce07464b3cc3b63666dd2df8e9a8c72029ac25a2
+
+Package: libnghttp2-static
+Architecture: i686
+Installed-Size: 276
+Maintainer: @termux
+Version: 1.68.0
+Homepage: https://nghttp2.org/
+Depends: libnghttp2 (= 1.68.0)
+Description: Static libraries for libnghttp2
+Filename: dists/stable/main/binary-i686/libnghttp2-static_1.68.0_i686.deb
+Size: 67200
+MD5Sum: 1be3d901b75a2415f094d4faefbcf223
+SHA1: 4c4e45c5620b1d488c47d5003b13c7b0899aae14
+SHA256: bb465cf1ceec35fc15269411bb54b5952cdf3d69ae06b5609c729a8a889f43cc
+SHA512: 7b2f9dbe46836cc8c62f23ea95ef9595497a5679ed8c5773ca5f64df491a25e03887b1f516c9c6b3439b3e26ba551f4ce111205c9521c4bf93f9b8f618f81c06
+
+Package: libnghttp2
+Architecture: i686
+Installed-Size: 520
+Maintainer: @termux
+Version: 1.68.0
+Homepage: https://nghttp2.org/
+Breaks: libnghttp2-dev
+Replaces: libnghttp2-dev
+Description: nghttp HTTP 2.0 library
+Filename: dists/stable/main/binary-i686/libnghttp2_1.68.0_i686.deb
+Size: 100252
+MD5Sum: 3d76dfd56fc33ef78c056412f55b8cff
+SHA1: 5c69d50039e8efa95481acaad7b2c87e8dbcba07
+SHA256: 16eac9a91d881bb0393a6ce0443153d6c3ee57555a67422e6daa930e1c3d3e5a
+SHA512: 26de8aabe360162a3002ced6707993312fff44a766e75a1fd3a49900985df516efa5a9f4ddae830c0c5416b8701ab03418d21249e2ebc71835797bd78879daae
+
+Package: libnpth-static
+Architecture: i686
+Installed-Size: 44
+Maintainer: @termux
+Version: 1.6-3
+Homepage: https://www.gnupg.org/related_software/npth/
+Depends: libnpth (= 1.6-3)
+Description: Static libraries for libnpth
+Filename: dists/stable/main/binary-i686/libnpth-static_1.6-3_i686.deb
+Size: 4452
+MD5Sum: c063825d40a74519ac068f5c1d32b044
+SHA1: b2ffce2208d5e379dc90e1ac07b3d836dc8b822f
+SHA256: 72c4edc2b1d68073eafe37203757e8e85e49ecc377396f580b8ca0f870e08a69
+SHA512: 4cbfaa4eeb719ba653ea8ea7bbdc6cf5b033d0fca42e70de7d0c170fc6744f168bfc06542ca38dc306f0e7db9f0a5cf60db447e677641103893ee7c4f386f7b7
+
+Package: libnpth
+Architecture: i686
+Installed-Size: 88
+Maintainer: @termux
+Version: 1.6-3
+Homepage: https://www.gnupg.org/related_software/npth/
+Breaks: libnpth-dev
+Replaces: libnpth-dev
+Description: New GNU Portable Threads Library
+Filename: dists/stable/main/binary-i686/libnpth_1.6-3_i686.deb
+Size: 11256
+MD5Sum: ad1c8628757b2498e99856ad7e162120
+SHA1: 595943da47b9b5ec273783e988267701332a16dd
+SHA256: 9885674b361a7bc2bf2c2d1186882394cc8955211e49ce7b72ef7f1bf56621e7
+SHA512: b4cf5fc33a0ebaf45888ae18bd7c8118dfeab2c3d9168f12841c101287d8f6b5bbc2642f645ef7c43c9558fde93b5775211820afe4e5e742e24ceaa6e31a7fc0
+
+Package: libpng-static
+Architecture: i686
+Installed-Size: 276
+Maintainer: @termux
+Version: 1.6.53
+Homepage: http://www.libpng.org/pub/png/libpng.html
+Depends: libpng (= 1.6.53)
+Description: Static libraries for libpng
+Filename: dists/stable/main/binary-i686/libpng-static_1.6.53_i686.deb
+Size: 88076
+MD5Sum: f4a865b9d0644bc0b7c743359bd8604c
+SHA1: cfd7c50520ca756e1e1bcf640dbee1dade696606
+SHA256: 87a8011428e57cb7305b7726e7970cf6bae4facb5e557e40eaa39b841dc3e66c
+SHA512: e64262b22f44cfddfd5c30a21827938b56ca8437acb4b60801f844f1fe4ceca7a716d3b21495f00ff866dfaa4ebf8acb7252c7099b8318dd84fdc576d1a8b006
+
+Package: libpng
+Architecture: i686
+Installed-Size: 524
+Maintainer: @termux
+Version: 1.6.53
+Homepage: http://www.libpng.org/pub/png/libpng.html
+Breaks: libpng-dev
+Depends: zlib
+Replaces: libpng-dev
+Description: Official PNG reference library
+Filename: dists/stable/main/binary-i686/libpng_1.6.53_i686.deb
+Size: 200164
+MD5Sum: 31a553090f7bc2824b7fa938b66a5ec8
+SHA1: 2eee3131625b2260ea76c336791b552c19d205d5
+SHA256: ae6f0fc1593dd204637fa8f1bdf1c70f185e8dbf3972e13889fc5e98fca81716
+SHA512: 283d617a9c795b3f9f92d07bdcbee082f658314c2f198ba718d1848370a0e33073cca9ee8bb38b6d5e30b9cf8bd0ccdf9627259dfca72a75d4ad56720438e7e0
+
+Package: libsqlite-static
+Architecture: i686
+Installed-Size: 1396
+Maintainer: @termux
+Version: 3.51.1
+Homepage: https://www.sqlite.org
+Depends: libsqlite (= 3.51.1)
+Description: Static libraries for libsqlite
+Filename: dists/stable/main/binary-i686/libsqlite-static_3.51.1_i686.deb
+Size: 574252
+MD5Sum: a19002b3f1c2923c2e284dcf47725a1c
+SHA1: 9827972739b899d569d5b19b1ebd755997f80dc2
+SHA256: e708a87a3409e091a32155ae0542c2284ab6cbf64b995643fb55ec2a3c30cb4c
+SHA512: 48a7af99bbe0b3f86ca75d3e07f5469af489b9485038bc22b846c5a0f65d921938c4ad1f3832a7c2ff55475340f8a9865b68a73f2f7e182c03f238213945b5c5
+
+Package: libsqlite-tcl
+Architecture: i686
+Installed-Size: 1216
+Maintainer: @termux
+Version: 3.51.1
+Homepage: https://www.sqlite.org
+Depends: tcl, libsqlite (= 3.51.1)
+Breaks: sqlcipher (<< 4.4.2-1), tcl (<< 8.6.10-4)
+Description: tcl bindings for SQLite
+Filename: dists/stable/main/binary-i686/libsqlite-tcl_3.51.1_i686.deb
+Size: 558544
+MD5Sum: c0094ef4e820aae7a5d0445fb63bab20
+SHA1: 874d3b78006958b6087cd3318ff51379f26da569
+SHA256: eeea2cabe1e8838d1888cfbebf94463c457aa30b6770b9a27142f99395516b73
+SHA512: 86f46af99c36cb60f3426d00e0bf06bbdbf11c821c813288e5c75cfaaa216191dc6e03047ff2f86eeaf2677ca960684cc893fc76eb2af0650aee70a2147cd22b
+
+Package: libsqlite
+Architecture: i686
+Installed-Size: 3080
+Maintainer: @termux
+Version: 3.51.1
+Homepage: https://www.sqlite.org
+Breaks: libsqlite-dev
+Depends: zlib
+Replaces: libsqlite-dev
+Description: Library implementing a self-contained and transactional SQL database engine
+Filename: dists/stable/main/binary-i686/libsqlite_3.51.1_i686.deb
+Size: 766636
+MD5Sum: cd5c41bf87456958b97231739d1d8927
+SHA1: 68505eab6753b7258cb4f93fd21dcc55c36d6eaf
+SHA256: 0f372274df949c80ffea20efcd836b5a583a3e38c91406a5707a6d9bee2ca476
+SHA512: 4e12b2a2dec097fbfb28a5540c4617a2c9dec3c43a842e7e330592478a4ded9ac64cca93bb7fb270304c7574a777b812defb932cfb09dffcb196e7cfed20f6cd
+
+Package: libunbound-static
+Architecture: i686
+Installed-Size: 1608
+Maintainer: @termux
+Version: 1.24.2
+Homepage: https://unbound.net/
+Depends: libunbound (= 1.24.2)
+Description: Static libraries for libunbound
+Filename: dists/stable/main/binary-i686/libunbound-static_1.24.2_i686.deb
+Size: 453680
+MD5Sum: 488063e2ba122e86787a7c0076580d27
+SHA1: 3bc69a82622520283184b98dc4831c890b48628d
+SHA256: 1575db39ffbb1c0e23ec42765f137a79c1d2c32fcfa39a1245a3c3c38932fe9d
+SHA512: e0d87701ef41ce946d46537a52df1e87ca85d254ab44c31f25c59495d13b6b79b293f6dae70704ad8bab9efdfce5a2b661ed3ca8466a6171d72f58bee32bb01c
+
+Package: libunbound
+Architecture: i686
+Installed-Size: 1248
+Maintainer: @termux
+Version: 1.24.2
+Homepage: https://unbound.net/
+Breaks: unbound (<< 1.17.1-1)
+Depends: libevent, libnghttp2, openssl, resolv-conf
+Replaces: unbound (<< 1.17.1-1)
+Description: A validating, recursive, caching DNS resolver
+Filename: dists/stable/main/binary-i686/libunbound_1.24.2_i686.deb
+Size: 393124
+MD5Sum: 0cc6ae46c7bfdaaf6600fc717dea48ba
+SHA1: 594686690d0180cfe73c5cb221761fa3d2cd7735
+SHA256: 6c7ecbea73f6accaac2ec98b18acb1f6b6ffc398ae460a72112d13d088e57203
+SHA512: c8080c150b9dd028a75c92a2c8d8a54bea9bd5df3e0a5d8bc9346358264f040baea5a728c59430b448898ee6ea69d232bb2b369fd13a600270eda0654c609fe0
+
+Package: libunistring-static
+Architecture: i686
+Installed-Size: 2636
+Maintainer: @termux
+Version: 1.3-1
+Homepage: https://www.gnu.org/software/libunistring/
+Depends: libunistring (= 1.3-1)
+Description: Static libraries for libunistring
+Filename: dists/stable/main/binary-i686/libunistring-static_1.3-1_i686.deb
+Size: 493184
+MD5Sum: ce7a1e90a729cd8c7395f32090379460
+SHA1: a9465965b3e190844feaf48776cae447b822f059
+SHA256: 5e6f6324e40feb38878c411b692ee2a7e391bb8351791cae0a108d6cdb5f5937
+SHA512: 2abe7d84b6717dd43cf0dd5bc466fa8dddb1178a372b180721fc1ff3b2522ed074e9534abc83aa7d7218ca189a6fdcd5196ca8e8d42c33c032be4ed6ad3b9d66
+
+Package: libunistring
+Architecture: i686
+Installed-Size: 3180
+Maintainer: @termux
+Version: 1.3-1
+Homepage: https://www.gnu.org/software/libunistring/
+Breaks: libunistring-dev
+Depends: libandroid-support, libiconv
+Replaces: libunistring-dev
+Description: Library providing functions for manipulating Unicode strings
+Filename: dists/stable/main/binary-i686/libunistring_1.3-1_i686.deb
+Size: 558152
+MD5Sum: 48840e2505e81a420d8b56de4b1e6177
+SHA1: 75cf038a95748a115404c0b247ea4067056fb9e7
+SHA256: d121e9752c9a035c7371167561919ae3edd152ba497695c6f4e00127acf1e281
+SHA512: 92d0f4cdb27465b0a70147a41c22c519ee0677e56340fed16d22e53d3b8a7fee29c1e82be55f91c0a82b3a36148e4edb3a4e8530ef125e70c9e13dd36e517cfd
+
+Package: libusb-static
+Architecture: i686
+Installed-Size: 184
+Maintainer: @termux
+Version: 1.0.29-1
+Homepage: https://libusb.info/
+Depends: libusb (= 1.0.29-1)
+Description: Static libraries for libusb
+Filename: dists/stable/main/binary-i686/libusb-static_1.0.29-1_i686.deb
+Size: 48108
+MD5Sum: 7c85e6af02e47ac02184fb2976a04856
+SHA1: f10a71817c177c1ea6ca128edfa0d30473fe29b7
+SHA256: 883d6e79d5cbf5d1e5c7352b878aad2d5f849c71bc67223795186daf5143bca9
+SHA512: 012f895ea76d88b79e202eb159e95adcc7201aa227f2999904c180977ff9583bb7720f1a203602e2f8ee336625a249840e97b60d2ff309be549eb575a07aebb8
+
+Package: libusb
+Architecture: i686
+Installed-Size: 244
+Maintainer: @termux
+Version: 1.0.29-1
+Homepage: https://libusb.info/
+Breaks: libusb-dev
+Replaces: libusb-dev
+Description: A C library that provides generic access to USB devices
+Filename: dists/stable/main/binary-i686/libusb_1.0.29-1_i686.deb
+Size: 59024
+MD5Sum: 7ac7712b80a032e575a0c57553942b71
+SHA1: 4f636adc21574bb82352fbe3a9eb47437ea7155d
+SHA256: 5909d8e7d764d541272cad0448f81cdc48ee5acc2545f5744099a29a956b3899
+SHA512: 2e0808059359ec7a9a4b4b130bd2899b20da6e1a01c7677491eb16bb5af33fa74270e8978bdf709e0ef63fa283ba975152d7056222e0a00380995e09a624b9d7
+
+Package: libx11-static
+Architecture: i686
+Installed-Size: 1732
+Maintainer: @termux
+Version: 1.8.12-1
+Homepage: https://xorg.freedesktop.org/
+Depends: libx11 (= 1.8.12-1)
+Description: Static libraries for libx11
+Filename: dists/stable/main/binary-i686/libx11-static_1.8.12-1_i686.deb
+Size: 563476
+MD5Sum: 972c9a934dbb215e7604e5b56636a7d1
+SHA1: f8630ab08b65d8709f5d13ecc211f9abc23ab5a0
+SHA256: dd17faba6d1efbb43d14a4ce40dc0458640ad2b162eba35320985b1b7e5a0b88
+SHA512: 3afaa96700d933417b75bd463766b4e2b0e6a9d245c6bf4c56bd20a1003b952b72a609bc108388f8292d43d6b6978263295d00d1109efba3c5e0eb6cff3408c9
+
+Package: libx11
+Architecture: i686
+Installed-Size: 13676
+Maintainer: @termux
+Version: 1.8.12-1
+Homepage: https://xorg.freedesktop.org/
+Depends: libandroid-support, libxcb
+Recommends: xorg-xauth
+Description: X11 client-side library
+Filename: dists/stable/main/binary-i686/libx11_1.8.12-1_i686.deb
+Size: 1928008
+MD5Sum: cc5bac2a348de8f7ef079df0237e0279
+SHA1: 81a69297c5f14370a07a02287102f52c2cdcf62d
+SHA256: 527f1c0812021699dbbbe8d0ed57727c34e003a89fb525137a73b2ca6c6232a0
+SHA512: 9d950e78f0cf761664f1bd12da07efe179840d58b3044890113bae4ec18d800639f3a54b3a7b6f30b7c1f58534dc1ab3af9d04c81e056d7998ef274ff1df96cd
+
+Package: libxau
+Architecture: i686
+Installed-Size: 124
+Maintainer: @termux
+Version: 1.0.12-2
+Homepage: https://xorg.freedesktop.org/
+Description: X11 authorisation library
+Filename: dists/stable/main/binary-i686/libxau_1.0.12-2_i686.deb
+Size: 9144
+MD5Sum: 1201810e434d42258bfa18d257be1c63
+SHA1: 2df2dac003b87927b93d8f3ad2acec36fc5c2e70
+SHA256: f3392a261048851f9bbfe78eef689368cfdfe6eb0bfd8256c1a128214e4b5981
+SHA512: 2cf5c1137e6b0b80f2a5f3ffbd205c6baa2bd4a3ab2e6075b864778028c447c71d956c9331e8a06835cd1c628e8301e6031ea13aaaf9a22e4e1d634f1d384ff3
+
+Package: libxcb-static
+Architecture: i686
+Installed-Size: 1192
+Maintainer: @termux
+Version: 1.17.0-1
+Homepage: https://xcb.freedesktop.org/
+Depends: libxcb (= 1.17.0-1)
+Description: Static libraries for libxcb
+Filename: dists/stable/main/binary-i686/libxcb-static_1.17.0-1_i686.deb
+Size: 143916
+MD5Sum: 584af8b11c3cd9adb4e875521aa4f4ae
+SHA1: fb2b1d0a4011679bbc7d53d2be7d044b3801fba8
+SHA256: 7eb21d74b63288306766ebbc2f88e68ab0e0e45d1ae38dd4a93fa7f59949659e
+SHA512: 7ef6e65c470ed25384c501ba067a064cef5aa7ebf550e86c7283b0d5176d4109c757ffd66bf5956b3d332bcbe304e41a4b0904c5bcacb37b51847e7e3930ae82
+
+Package: libxcb
+Architecture: i686
+Installed-Size: 12820
+Maintainer: @termux
+Version: 1.17.0-1
+Homepage: https://xcb.freedesktop.org/
+Depends: libxau, libxdmcp
+Recommends: xorg-xauth
+Description: X11 client-side library
+Filename: dists/stable/main/binary-i686/libxcb_1.17.0-1_i686.deb
+Size: 915740
+MD5Sum: c0a41fb9af4e2608973b204cd7fe90f8
+SHA1: dc4447911a51323f9ca21647995cd118db05c453
+SHA256: 263312d06738694b14b00b440a262c169b120a0ef6703fa482326e198fab6e46
+SHA512: a737d959e27beff45431454ce53fcdd58ed5d00b78c96599853f7fb45343640e4821db8bd1a03ab65a71414b25db8ef3abf06629f395e28533aa5f693415617e
+
+Package: libxdmcp-static
+Architecture: i686
+Installed-Size: 56
+Maintainer: @termux
+Version: 1.1.5-2
+Homepage: https://xorg.freedesktop.org/
+Depends: libxdmcp (= 1.1.5-2)
+Description: Static libraries for libxdmcp
+Filename: dists/stable/main/binary-i686/libxdmcp-static_1.1.5-2_i686.deb
+Size: 7588
+MD5Sum: de1c29e542e3d317d71f8b557621b552
+SHA1: 579488ab1031f9186f93a26a492201dd59b80ee2
+SHA256: c7c42e336508ecef36d59f7a656ebd7b0bc24b8599f92b24d0f539b9f3b37696
+SHA512: dda5cc45fc9af91d58d3f11b856b59eafe4006ee403c788f79a11621557c7f7d12e837fb834a1e3d801e14cd8149c749c692e1ea442faf531dd00c7d09221750
+
+Package: libxdmcp
+Architecture: i686
+Installed-Size: 196
+Maintainer: @termux
+Version: 1.1.5-2
+Homepage: https://xorg.freedesktop.org/
+Description: X11 Display Manager Control Protocol library
+Filename: dists/stable/main/binary-i686/libxdmcp_1.1.5-2_i686.deb
+Size: 24408
+MD5Sum: ac82851e214151f13fe08a7ec475075f
+SHA1: afc912bf23f0bc2bf02c2918ea60bee5f80fb0f1
+SHA256: 3cd7bd8f1821c0a8d8019497244014d4c5a0ce3956f8ea8cfa876fa3ae9b4ee3
+SHA512: 7aa21ad9eed7d228b70df7b509822ddedd6cb2f47c86ec185509c8cbde585c2f505c7daa10e76ea7388872db11c540a9b97c0812fc5a95218c8caf164db6d6cb
+
+Package: libxext-static
+Architecture: i686
+Installed-Size: 120
+Maintainer: @termux
+Version: 1.3.6-1
+Homepage: https://xorg.freedesktop.org/
+Depends: libxext (= 1.3.6-1)
+Description: Static libraries for libxext
+Filename: dists/stable/main/binary-i686/libxext-static_1.3.6-1_i686.deb
+Size: 22432
+MD5Sum: 4d03b7c4031126c1550390949b030828
+SHA1: 22b5323491f11db905f9d8f53d6245e598e0e0aa
+SHA256: 3124099569206dd897e4634160ec253784f6191002db3b49eb2e0589b4796170
+SHA512: bddf69aae7a12203504f2f19bfa4eb82a1f820b50d84dc56649ddeb45306f7bf07cf5cc85f574d48b4c5b220f928084830417b7e9b3fa1a35107d78208d33a52
+
+Package: libxext
+Architecture: i686
+Installed-Size: 608
+Maintainer: @termux
+Version: 1.3.6-1
+Homepage: https://xorg.freedesktop.org/
+Depends: libx11
+Description: X11 miscellaneous extensions library
+Filename: dists/stable/main/binary-i686/libxext_1.3.6-1_i686.deb
+Size: 96428
+MD5Sum: c56073a4d0b8c3b592c4cbefd7fcb241
+SHA1: b1115b4067566fdab30391afc72a7ef075db1c5f
+SHA256: da622b4e12f58a0c2f917f8dca83c71dbc21a4406af85dfdedb7675d123b9d93
+SHA512: 81df48b40cf33bf04c7068c3241e4c81ef39631d4182fa42b59c56313b970b4a85a4f55089032aecb38a55354f13bfabf1ef1b5034e2e4fddda32a4e2fa120b2
+
+Package: libxft-static
+Architecture: i686
+Installed-Size: 132
+Maintainer: @termux
+Version: 2.3.9-1
+Homepage: https://xorg.freedesktop.org/
+Depends: libxft (= 2.3.9-1)
+Description: Static libraries for libxft
+Filename: dists/stable/main/binary-i686/libxft-static_2.3.9-1_i686.deb
+Size: 35076
+MD5Sum: 920730c862da24940f8f8904cf71727b
+SHA1: e27a5f74088e9dfc894a059762fdfd8e332d72a1
+SHA256: 7789ad7d2291bc2c7941a6464ae5f76c105d40e87f8d53e6c84fc754efb223fd
+SHA512: 948ea4c1286f2ca382283858e7e9b7b574251ffec0d317192e15064886012f6c3f8ef54ab71c54d47b4a41fb3eb66a989cf10912a711110662e362dac87cd743
+
+Package: libxft
+Architecture: i686
+Installed-Size: 488
+Maintainer: @termux
+Version: 2.3.9-1
+Homepage: https://xorg.freedesktop.org/
+Depends: fontconfig, freetype, libx11, libxrender
+Description: FreeType-based font drawing library for X
+Filename: dists/stable/main/binary-i686/libxft_2.3.9-1_i686.deb
+Size: 48400
+MD5Sum: 3f48dd4fcb780f37abfead6169ff8e51
+SHA1: 18df1c7717a20df9d7a90f3f5a621f6853e41bc7
+SHA256: 662153427c1074767ac91ae45da31086d8a15a7d2777f74385d1429e7a80216d
+SHA512: 142f5672b11d8504abdfe30c05e57092dcd9a193d4423db1bfc25edfd7a8522fe8109b720ce867dc68a175706b8d6cdad36f9f914607535b0b9ec1f25aa0db51
+
+Package: libxrender
+Architecture: i686
+Installed-Size: 160
+Maintainer: @termux
+Version: 0.9.12-1
+Homepage: https://xorg.freedesktop.org/
+Depends: libx11
+Description: X Rendering Extension client library
+Filename: dists/stable/main/binary-i686/libxrender_0.9.12-1_i686.deb
+Size: 23968
+MD5Sum: 5f15368b3797666b5d2b48820a9d648e
+SHA1: fde73ca8bb46704a7604a32f28b88a44a35d4e9e
+SHA256: d2315e2fa6218a197960048984759e775c48811474b0b65de294ff5be80b33b3
+SHA512: babd0dda60dea483ae2623d06fb2fa338dab13b666eae14bc3d999d64b673691b20d736da6b3077203f1a2710914fd680d765a0ede860fef2e134b46d915c7d6
+
+Package: libxss-static
+Architecture: i686
+Installed-Size: 40
+Maintainer: @termux
+Version: 1.2.5
+Homepage: https://xorg.freedesktop.org/
+Depends: libxss (= 1.2.5)
+Description: Static libraries for libxss
+Filename: dists/stable/main/binary-i686/libxss-static_1.2.5_i686.deb
+Size: 3920
+MD5Sum: b6f875a496c85ab00e5d86d6b4f328b6
+SHA1: 9088c5f750fd4244580c7bd0ea4d19c97248ac1d
+SHA256: 5c622cc8f2848f5ed3da535b86cf09b4ee99bff5d7369226853053694b7b248a
+SHA512: cd67e99f0e587a28f38bca4310b8fdcaaac5bd8399632fc4f0ebccd1d9bec4837f64ca31e721238a84b20df09819b6042052d493c1a3271a6d51645d5b8aabd2
+
+Package: libxss
+Architecture: i686
+Installed-Size: 144
+Maintainer: @termux
+Version: 1.2.5
+Homepage: https://xorg.freedesktop.org/
+Depends: libx11, libxau, libxcb, libxdmcp, libxext
+Description: X11 Screen Saver extension library
+Filename: dists/stable/main/binary-i686/libxss_1.2.5_i686.deb
+Size: 11696
+MD5Sum: e55154ea63f82032eac69d4cf6fb570c
+SHA1: 39f00b092b9fde234324aa95de9299194404baac
+SHA256: 6a9cfebe694ba967718efdc1e67dc11b39b3dd0d79202f1c8ba16ef6772d831d
+SHA512: 76b0a2e7be278316657f130d999542ed83f0d3805a246e1622ee2181531ca9a90cf25172bfeef15ea996fd0a700826f9db70941f6ed0635841b95b9cb8e31a45
+
+Package: ncurses-static
+Architecture: i686
+Installed-Size: 600
+Maintainer: @termux
+Version: 6.5.20240831-3
+Homepage: https://invisible-island.net/ncurses/
+Depends: ncurses (= 6.5.20240831-3)
+Description: Static libraries for ncurses
+Filename: dists/stable/main/binary-i686/ncurses-static_6.5.20240831-3_i686.deb
+Size: 154664
+MD5Sum: a9fb2a1996a5a5aabbdb43f0a85d4380
+SHA1: 8838a43293addc2498ff328cbdb02fc4bba53daa
+SHA256: c85bc73863fede2b5cd8407e5efa92a84f9208188a85fc2844b3c0fcbfe053ce
+SHA512: a2edd8720cc20aa270ffedf20859d1561b45b22bf12c57cb646ebf368b9ff9233b64c604db07c6bb1d15c37ce5de065a8e948343ccf2dfc5af3acb548d97db60
+
+Package: ncurses-ui-libs-static
+Architecture: i686
+Installed-Size: 204
+Maintainer: @termux
+Version: 6.5.20240831-3
+Homepage: https://invisible-island.net/ncurses/
+Depends: ncurses-ui-libs, ncurses (= 6.5.20240831-3)
+Description: Static libraries for terminal user interfaces based on ncurses
+Filename: dists/stable/main/binary-i686/ncurses-ui-libs-static_6.5.20240831-3_i686.deb
+Size: 39204
+MD5Sum: 89c3ca1c59a9f65aea5aef6ac644930a
+SHA1: 7dc65411187fa603cec4d34a2690b2739eb76ea8
+SHA256: 8a046d81b615abf61062fa5aba6251a582fe38322bea6bcefe039b66d52733d2
+SHA512: 2b509b584476ccf3e472672cd42256fc55d6910b7a14bb2dc3c854dbd940bc74f0432f28fb5f2bc82b3602e7234cfdf5dbfadda956adf130d3742a1947d26e6c
+
+Package: ncurses-ui-libs
+Architecture: i686
+Installed-Size: 140
+Maintainer: @termux
+Version: 6.5.20240831-3
+Homepage: https://invisible-island.net/ncurses/
+Depends: ncurses (= 6.5.20240831-3)
+Breaks: ncurses (<< 6.4)
+Replaces: ncurses (<< 6.4)
+Description: Libraries for terminal user interfaces based on ncurses
+Filename: dists/stable/main/binary-i686/ncurses-ui-libs_6.5.20240831-3_i686.deb
+Size: 35664
+MD5Sum: a351e575ebec2fe91279575ce8e898a7
+SHA1: b41eb5019e1a39ac10ae41cedbad3bdae08dbda1
+SHA256: 715b019562e769208308c4f58924d6cd8f45bfcde8265704fb9dba9e5e29622c
+SHA512: 886e805cf6d800412d3d38b3608f4039c0cd68badaf311e780e6b01639f273df2e9a7d81b9f95b0bde2368201e436a3ec152e0d6c47f961050c831a9323400f7
+
+Package: ncurses-utils
+Architecture: i686
+Installed-Size: 248
+Maintainer: @termux
+Version: 6.5.20240831-3
+Homepage: https://invisible-island.net/ncurses/
+Depends: ncurses (= 6.5.20240831-3)
+Description: Tools for working with terminals
+Filename: dists/stable/main/binary-i686/ncurses-utils_6.5.20240831-3_i686.deb
+Size: 89396
+MD5Sum: b3dbc0dba093137a9651d02f1ea910cb
+SHA1: b172c63ec7442f1d81c1aab07df19bddb58fdc1a
+SHA256: 952b8d0a29897561a45e124fdddaa6f4bbb7668a45e9336f3fcf336c16da303d
+SHA512: 265878fd55cbc4b9d1ba23c805e8bea89f83d3e1e8bbfacd4797c9607478630cfdb1ba26a71ed76d168daa26267f5bcde153d9599ba6888144b49c6f319bb79e
+
+Package: ncurses
+Architecture: i686
+Installed-Size: 1564
+Maintainer: @termux
+Version: 6.5.20240831-3
+Homepage: https://invisible-island.net/ncurses/
+Breaks: ncurses-dev, ncurses-utils (<< 6.1.20190511-4)
+Replaces: ncurses-dev, ncurses-utils (<< 6.1.20190511-4)
+Description: Library for text-based user interfaces in a terminal-independent manner
+Filename: dists/stable/main/binary-i686/ncurses_6.5.20240831-3_i686.deb
+Size: 548928
+MD5Sum: 3091280a21b89a78c4508d92e22f28a6
+SHA1: ea68424c311e8ab7b569bbef1783469d53f52d1d
+SHA256: 61f5474026348fc40cf94a4ecb312969f7bd8aaa29e112b7c4184c47ebabafcd
+SHA512: bc198f751f728b2a22b53b18362da18c0163c8c3b082fc84e9645ffec3e83fc2b426700e9859a954431fc74e29fcb4d502f65add7c7c93834425335a83f49923
+
+Package: nettle
+Architecture: i686
+Installed-Size: 100
+Maintainer: @termux
+Version: 3.10.2-1
+Homepage: https://www.lysator.liu.se/~nisse/nettle/
+Depends: libnettle (= 3.10.2-1)
+Description: Low level cryptographic tools
+Filename: dists/stable/main/binary-i686/nettle_3.10.2-1_i686.deb
+Size: 18640
+MD5Sum: 21612b46e51768cbee36540ea32de985
+SHA1: a16ca3a7aae1c28c48af487d8923642967d810be
+SHA256: 4ee4c8b381424e0a70cd111f50b3690a9ce3e9a0bbe22c5ffcb14baaf7ea7047
+SHA512: b9751faa71c744f97808dd9e21146f2ef8c88f49c4189e65f1158fa2db2bf3536266fea4b007a92a54289bc0ba8ec2328f4f9e316b33debfd909b3ec7890d88b
+
+Package: openssl-static
+Architecture: i686
+Installed-Size: 8676
+Maintainer: @termux
+Version: 1:3.6.0
+Homepage: https://www.openssl.org/
+Depends: openssl (= 1:3.6.0)
+Description: Static libraries for openssl
+Filename: dists/stable/main/binary-i686/openssl-static_1:3.6.0_i686.deb
+Size: 2108760
+MD5Sum: f2f572063d7dc1cf67287961b5c23456
+SHA1: 56b569fc112a85fc20d1d634494dda8e93ff44f5
+SHA256: 03e5de09f502e6d737060b2f50f62788a3d00961961a2fc1f471bea5216d51f4
+SHA512: 16e072882ae6f05c56a02520730077d33b3f92870122d2587df4fe4c31be62e40ace8a207b096b9ab806173d30f16b3d0219dca240762fce65b3dbb69a72d3b8
+
+Package: openssl-tool
+Architecture: i686
+Installed-Size: 860
+Maintainer: @termux
+Version: 1:3.6.0
+Homepage: https://www.openssl.org/
+Depends: openssl (= 1:3.6.0)
+Description: The openssl command line cryptographic tool
+Filename: dists/stable/main/binary-i686/openssl-tool_1:3.6.0_i686.deb
+Size: 287592
+MD5Sum: 0eeefd34639f2b035f1ff81b13c1412a
+SHA1: 58788fd9b6f6bd76059178fa5658b6e1af918853
+SHA256: 5672315e7f643b747968b97ae26929d37e0bd488f6ca11f1662848692fc24c0a
+SHA512: 2be1ea3df5bc467261b82696076ed5e32469de6149b36ce4ad8a00b5ca16902deb695e2ac06d3b3ffab0aa04e916d513bf30409d509f0fb068638fc77a432d3c
+
+Package: openssl
+Architecture: i686
+Installed-Size: 7708
+Maintainer: @termux
+Version: 1:3.6.0
+Homepage: https://www.openssl.org/
+Breaks: openssl-tool (<< 1.1.1b-1), openssl-dev
+Depends: ca-certificates, zlib
+Conflicts: libcurl (<< 7.61.0-1)
+Replaces: openssl-tool (<< 1.1.1b-1), openssl-dev
+Description: Library implementing the SSL and TLS protocols as well as general purpose cryptography functions
+Filename: dists/stable/main/binary-i686/openssl_1:3.6.0_i686.deb
+Size: 2077012
+MD5Sum: 05d7e9bf66ced6690c96bfd8f0410316
+SHA1: 96a6a799a434f2d2198d99771cdf3be3b7f14a26
+SHA256: 4112448b27277cdb800944b279295dc103a2a8660a1ce637ea6516437af0fa88
+SHA512: e0c1179b6ae9416b52d418b6d684d88b2e48b11057706f64ea68c45b45d76193b21f11c2fd25c43ad5cfcc3b48bab083d6abcbdfa9f3d7b3e3cf28f78488d0c9
+
+Package: pcre2-static
+Architecture: i686
+Installed-Size: 1784
+Maintainer: @termux
+Version: 10.47
+Homepage: https://pcre2project.github.io/pcre2/
+Depends: pcre2 (= 10.47)
+Description: Static libraries for pcre2
+Filename: dists/stable/main/binary-i686/pcre2-static_10.47_i686.deb
+Size: 404336
+MD5Sum: 90cb796bfd397748810dbd82f5de3427
+SHA1: e41efa850d6fd8937cd9167e899efa9e0dbf018f
+SHA256: 46736acd944aff7dc5c5a147b05606694cd5819467ba6503de42e6201c590497
+SHA512: 3b050cd5ec5ecef1399c2ab02601c853a8f83f1396d9ddf9601a7c7f9692432c20f31f49e8254e20cf124dc4bcfffa87f3bea27cd55cf2ae7817aace7bb7f2bc
+
+Package: pcre2
+Architecture: i686
+Installed-Size: 4480
+Maintainer: @termux
+Version: 10.47
+Homepage: https://pcre2project.github.io/pcre2/
+Breaks: pcre2-dev
+Replaces: pcre2-dev
+Description: Perl 5 compatible regular expression library
+Filename: dists/stable/main/binary-i686/pcre2_10.47_i686.deb
+Size: 1006732
+MD5Sum: 182eee9c3fb6c06afd84ecfaa41bb7d2
+SHA1: 50c0d5ef9c8a48686d1473bba76926819e3a7134
+SHA256: c32f2ad1bbdd51ddae83e6d0caf92ce3c2ae247530963d6c887a81d54386f791
+SHA512: 5146343188b7f34b04030f98abd5e141f870ca7f742c316a4518bdcb492a7ab782b3960e443a6ea44ae4e1507ea2c7b8b53e2b49e55e8e7b552425acb256d499
+
+Package: pcre2grep
+Architecture: i686
+Installed-Size: 96
+Maintainer: @termux
+Version: 10.47
+Homepage: https://pcre2project.github.io/pcre2/
+Depends: pcre2 (= 10.47)
+Description: A grep with Perl-compatible regular expressions
+Filename: dists/stable/main/binary-i686/pcre2grep_10.47_i686.deb
+Size: 34156
+MD5Sum: ded6632b06a1faa35b33f9eaa6702a30
+SHA1: 45b64fc31adaf4f22f9b8ee245530aa416f5642b
+SHA256: 88d9bfde79948096a30154d2ae3ac5479062afd222d9fa2c5108e31b4bade537
+SHA512: 84db5d4be2a268a42c8951987b5c5b71768f185e2e9e07f1fc21013983a338177af6396015041366d08ce726d92d2ce256bfdebac5ce7f0d10284fee682012e1
+
+Package: pinentry
+Architecture: i686
+Installed-Size: 200
+Maintainer: @termux
+Version: 1.3.2-2
+Homepage: https://www.gnupg.org/related_software/pinentry/index.html
+Depends: libandroid-support, libassuan, libgpg-error, libiconv, ncurses
+Description: Dialog allowing secure password entry
+Filename: dists/stable/main/binary-i686/pinentry_1.3.2-2_i686.deb
+Size: 48124
+MD5Sum: 8e392d27107f97d5b9e0cfe1c8aed9a6
+SHA1: fdc8e81c0702bc2b994acb518f04873cd86775ea
+SHA256: 7796e9376e28834f20d1cce7488b98e44fdb62ff6f40dd0497a4316b2cd87d91
+SHA512: fa70d1e7d3b05586909bb22c104b3a4a0476df04571edd5276c465308f14a4080d6440bf014291a04ae5f1b142f07a381a0afa75537c3a67ce8c0f75c66ccd8b
+
+Package: python-static
+Architecture: i686
+Installed-Size: 29616
+Maintainer: @termux
+Version: 3.12.12
+Homepage: https://python.org/
+Depends: python (= 3.12.12)
+Description: Static libraries for python
+Filename: dists/stable/main/binary-i686/python-static_3.12.12_i686.deb
+Size: 6501636
+MD5Sum: 0c0397042dd04541c8961a53ca13a91a
+SHA1: 5c2115cc5edc8a809cf69a155eddacece52872ca
+SHA256: 4fe9ede29702bd5d9d6eaff28c98ac180be5bc5d76da6369ec25ffdda1f8398c
+SHA512: 68960a02dba150a241002eb627dd9f7d6782479102fdfcae6934b6139e4b49e1c7f84e67c6bf070947eefea3f7d3e781ebad264d8c7a49eafe266ed6e67f9d96
+
+Package: python-tkinter
+Architecture: i686
+Installed-Size: 11044
+Maintainer: @termux
+Version: 3.12.12
+Homepage: https://python.org/
+Depends: tcl, tk, python (= 3.12.12)
+Breaks: python (<< 3.11.1-3)
+Replaces: python (<< 3.11.1-3)
+Description: Tkinter support for Python 3
+Filename: dists/stable/main/binary-i686/python-tkinter_3.12.12_i686.deb
+Size: 1219144
+MD5Sum: 1d2b60a4a773051f5a84d0e7bb40ac7f
+SHA1: 4ef09932ba0b30fc484c399f66a35dfb5d5dd10f
+SHA256: 13ecf1b84034ef10dbb7649344e688b6c2cfa05f0a96a40976b84b0508efebdd
+SHA512: e881782b941249ba3eaf2ac44d185339223d4dffe9150699ab536164c4a3f4e9186d7df81143853a954cc3eefd55135f0c61415abb19313f3335e4a84098e3c2
+
+Package: python
+Architecture: i686
+Installed-Size: 56588
+Maintainer: @termux
+Version: 3.12.12
+Homepage: https://python.org/
+Breaks: python2 (<= 2.7.15), python-dev
+Depends: gdbm, libandroid-posix-semaphore, libandroid-support, libbz2, libcrypt, libexpat, libffi, liblzma, libsqlite, ncurses, ncurses-ui-libs, openssl, readline, zlib
+Recommends: python-ensurepip-wheels, python-pip
+Replaces: python-dev
+Provides: python3
+Suggests: python-tkinter
+Description: Python 3 programming language intended to enable clear programs
+Filename: dists/stable/main/binary-i686/python_3.12.12_i686.deb
+Size: 7692688
+MD5Sum: cc0c08c9fa828026894fdb2a16f38b9a
+SHA1: d37ea4eb9d51f2ea4a942b2ac6d87790b0421076
+SHA256: f4e9941953e08bdc6ed8b5d28bb42f15940cf5a95ef3b7b6a8caca9ffdfe841e
+SHA512: a9b11aa07f136f5fe2cf7a21b4290d8ffedb0ae3ebd1244cd4b1af8da2d2ec7bd5bd8ce3e2cfab94a557ebb00bb5a0f741ba2558929f8d269d12c41d393db6d4
+
+Package: pyunbound
+Architecture: i686
+Installed-Size: 252
+Maintainer: @termux
+Version: 1.24.2
+Homepage: https://unbound.net/
+Depends: python, libunbound (= 1.24.2)
+Conflicts: unbound (<< 1.15.0-1)
+Description: Python bindings for Unbound
+Filename: dists/stable/main/binary-i686/pyunbound_1.24.2_i686.deb
+Size: 41824
+MD5Sum: 78de6386780e8cf1b85a5d0a97ff0fde
+SHA1: dd0dcf0f4004832bd8b1f3206edf4d83f2aa345c
+SHA256: 0205383782e43d41b017e728135d6eb61140a1766921f6e3fff8b174aeac2272
+SHA512: 08fbcc85f50e10536dbcd14f4e23fbbc00738ad2fc8ce8eaf2f98d5ae6fa829683c12e3e49c3c4caf108b584f6793ce1d8f3d140468d2f20a0bd2c2a4938ec1b
+
+Package: readline-static
+Architecture: i686
+Installed-Size: 488
+Maintainer: @termux
+Version: 8.3.1-2
+Homepage: https://tiswww.case.edu/php/chet/readline/rltop.html
+Depends: readline (= 8.3.1-2)
+Description: Static libraries for readline
+Filename: dists/stable/main/binary-i686/readline-static_8.3.1-2_i686.deb
+Size: 121136
+MD5Sum: 730ef2dff49d82a3034dacb0c1071e9f
+SHA1: c0e55d76a3e93ea34176ef75fd1d7ce4fd93949c
+SHA256: 880f6ba58b94a1d45a4d729858152a0e66844edd5bc0b572bc6a65a87cc76d17
+SHA512: cacefefedf36beebf557c00c0dfd47a6812b263f0e0dd7d1c4b57602fe451f5f24474d85b3b52880a65531084761de8f654a8b2e365e15573f18d6e07db91eb8
+
+Package: readline
+Architecture: i686
+Installed-Size: 1876
+Maintainer: @termux
+Version: 8.3.1-2
+Homepage: https://tiswww.case.edu/php/chet/readline/rltop.html
+Breaks: bash (<< 5.0), readline-dev
+Depends: libandroid-support, ncurses
+Replaces: readline-dev
+Description: Library that allow users to edit command lines as they are typed in
+Filename: dists/stable/main/binary-i686/readline_8.3.1-2_i686.deb
+Size: 298264
+MD5Sum: 8e1d55ad4467ad76c6ddd91837827b80
+SHA1: d1b09abdc67b9808ef6fdeddb94efa487178fac7
+SHA256: 461a77b4206fcb57327f6cecb0602b79fb6b5489268ced455c2fac9eb0fc82a7
+SHA512: 4deaadc5997c10f1fa3771e2e76df9bba82fee2b02b421d8acb45abc80df3f3c09733d704943830ecf55cb5e7c11dcc3d033401b1d3430e93d1c4535594a6adc
+
+Package: resolv-conf
+Architecture: i686
+Installed-Size: 48
+Maintainer: @termux
+Version: 1.3
+Homepage: https://man7.org/linux/man-pages/man5/resolv.conf.5.html
+Description: Resolver configuration file
+Filename: dists/stable/main/binary-i686/resolv-conf_1.3_i686.deb
+Size: 1008
+MD5Sum: 0d18016b2796fedd309281b91837989e
+SHA1: 7af137e9042d449d9c1e73c79ca768812cb83fa0
+SHA256: 65112e3642a91b90fe696febb3d938999f2626292052f55a9c35142ead6fee18
+SHA512: 23fac07fe926a114ee18fd694a0dbe3e1d188e3ca50ba8a3ad55c8d3f863712da41570a9c070c5390d6967d8066ff22fe8fd5276018fd099de9c6f57e8c17604
+
+Package: scdaemon
+Architecture: i686
+Installed-Size: 496
+Maintainer: @termux
+Version: 2.5.11
+Homepage: https://www.gnupg.org/
+Depends: libgcrypt, libksba, libgpg-error, libassuan, libnpth, libusb, gnupg (= 2.5.11)
+Conflicts: gnupg (<< 2.3.3-2)
+Replaces: gnupg (<< 2.3.3-2)
+Description: Daemon invoked by gpg to manage smartcards
+Filename: dists/stable/main/binary-i686/scdaemon_2.5.11_i686.deb
+Size: 193664
+MD5Sum: e1200963743e9d223ad711780ddad3f9
+SHA1: 725559a5c77e6ac8e38ac67dad4b46ae07318616
+SHA256: 06b04ce940bf41faddadc7ffa17b68e2ccc36c6c9348cda5cff4f7ef6edba57a
+SHA512: 289b7075670c032f91185f67c0fc7c730c5f413a0cefb28854ccfef192d32ed9a4b6937730ea359e8dfd0d4537965c871e380524d6b45b4316609f0f066f7ef1
+
+Package: sqlite
+Architecture: i686
+Installed-Size: 1500
+Maintainer: @termux
+Version: 3.51.1
+Homepage: https://www.sqlite.org
+Depends: readline, zlib
+Description: Command line shell for SQLite
+Filename: dists/stable/main/binary-i686/sqlite_3.51.1_i686.deb
+Size: 678916
+MD5Sum: eb3ad1c62f25d83d096c65c0927767f6
+SHA1: 7af112caf7e884c7e8942d02270bc4b7c289467e
+SHA256: adc59d85442ef2565b9d926e515f813393499edf53ddde952680152e84514d01
+SHA512: 59e584035639ea0e2763cf0bd0cb850f88191b3e7c00cecdc946bada1f3ce90a232495661af561b839c9c8a487e30f4af5b67093cc833cb6e4035d5424e5cb6a
+
+Package: swig
+Architecture: i686
+Installed-Size: 6984
+Maintainer: @termux
+Version: 4.4.1
+Homepage: https://swig.org
+Depends: libc++, pcre2, zlib
+Description: Generate scripting interfaces to C/C++ code
+Filename: dists/stable/main/binary-i686/swig_4.4.1_i686.deb
+Size: 974844
+MD5Sum: 68da352e9495407182ca6be68233c46b
+SHA1: d9ea759f32ef0face53c3a16823bf5055e3af6ae
+SHA256: bf010aa4e649c5fdce79dff5b785ee39a9ca8948d52eccbb4324b73fded12fd7
+SHA512: 3f2d0b5621dc6431f250f9d296141bb9c5f8bcc69275167cb970e56648ff33a9f3cd0ff230a3bad6b731289dc87801da359377e530827a5c707cc8024d07c94c
+
+Package: tcl
+Architecture: i686
+Installed-Size: 7660
+Maintainer: @termux
+Version: 8.6.14-1
+Homepage: https://www.tcl.tk/
+Breaks: tcl-dev, tcl-static
+Depends: zlib
+Replaces: tcl-dev, tcl-static
+Description: Powerful but easy to learn dynamic programming language
+Filename: dists/stable/main/binary-i686/tcl_8.6.14-1_i686.deb
+Size: 2297304
+MD5Sum: 9675623afa632582fb3ad569d2904489
+SHA1: d5c9944036b88acdc20e45a7a0342c746d48e5a9
+SHA256: 676470fabb1df7065f60a313dbd76400eb55585b4969914447b3dc6c4f636761
+SHA512: 972e70036cfdcd56742565d048a82da451cef3241258b23788ada6fd3e58ee7994ae4d0b5060bd25f9e9965e82fa788355b4c076efd6eeba2cc1bfc38f8de2e8
+
+Package: tk
+Architecture: i686
+Installed-Size: 5424
+Maintainer: @termux
+Version: 8.6.14-1
+Homepage: https://tcl.sourceforge.net/
+Depends: fontconfig, libx11, libxft, libxss, tcl
+Description: A windowing toolkit for use with tcl
+Filename: dists/stable/main/binary-i686/tk_8.6.14-1_i686.deb
+Size: 1774376
+MD5Sum: de570489d67fb9a57f70101bf737b984
+SHA1: 913dac8746dc63130495a2c5fb18a1a5770e6e4f
+SHA256: 9a386e5e97ec9c57902a0544d256a580734a8aa847ba2a121839f5f9b4e2596d
+SHA512: a4cbed4f1e6cbda3a16184ab95b84340c99e32fca56b4ca289c90d3eb033d1f02f8804d89a2d077f1fdc91b5207f13d6385d6e4e52637bf6e3d6fa7bf4b3c2d8
+
+Package: unbound
+Architecture: i686
+Installed-Size: 3456
+Maintainer: @termux
+Version: 1.24.2
+Homepage: https://unbound.net/
+Depends: libexpat, libunbound (= 1.24.2)
+Description: Unbound command-line tools
+Filename: dists/stable/main/binary-i686/unbound_1.24.2_i686.deb
+Size: 661900
+MD5Sum: 9e2df693e1fab6997f14723f970350a7
+SHA1: 206105e3bc030e6868f87087b7dfcf2d177c5c15
+SHA256: 8d3bc1dee49ad7591e34c906c4d26dd49fcf8286b4a4a4197830a31a12846b4c
+SHA512: c1ab40b791efb7146a1cc01e96abbb628ed1851bf2588a6759152bc2183bf82f58f5a314208a5d9b7848e870c10172823a510d28fddbd0f1e183f19d748a952a
+
+Package: xz-utils
+Architecture: i686
+Installed-Size: 224
+Maintainer: @termux
+Version: 5.8.2
+Homepage: https://tukaani.org/xz/
+Essential: yes
+Depends: liblzma (= 5.8.2)
+Description: XZ-format compression tools
+Filename: dists/stable/main/binary-i686/xz-utils_5.8.2_i686.deb
+Size: 73456
+MD5Sum: 7a9fa145d39b3a37955b88358e3b4dba
+SHA1: 0a19828d03ac42549e8be616bade0107987727e5
+SHA256: 5535d98ce03f01cb9ba140420cca60dc84562c80485e0f933af192c99afd74e7
+SHA512: 8267ac8cdb6ce89773e586fee01adf6c8f1b6c1be836fc438b3a20aa1d82356e629089e6bd7ebffe0192c539cea1836b42ec2e006a9f1244084f2b0328398485
+
+Package: zlib-static
+Architecture: i686
+Installed-Size: 124
+Maintainer: @termux
+Version: 1.3.1-1
+Homepage: https://www.zlib.net/
+Depends: zlib (= 1.3.1-1)
+Description: Static libraries for zlib
+Filename: dists/stable/main/binary-i686/zlib-static_1.3.1-1_i686.deb
+Size: 39796
+MD5Sum: 6f46e5975ce397cb36d2dbbb10659120
+SHA1: 741e1d03e0fddd6b37efc1f054acc58a07902e15
+SHA256: 23a17d257766091ed3bd7c8a224fb93a107f8bcfe2495750b5d104139e0b2ec0
+SHA512: a455fa7867cd0acea6343b2efd3852629d0be37af4bf8b3ad6952686dbcb694ddba5546620e1667a27f598a8e3cefbc9d112784c66f585da529fdec62c243be2
+
+Package: zlib
+Architecture: i686
+Installed-Size: 260
+Maintainer: @termux
+Version: 1.3.1-1
+Homepage: https://www.zlib.net/
+Breaks: ndk-sysroot (<< 19b-3), zlib-dev
+Replaces: ndk-sysroot (<< 19b-3), zlib-dev
+Description: Compression library implementing the deflate compression method found in gzip and PKZIP
+Filename: dists/stable/main/binary-i686/zlib_1.3.1-1_i686.deb
+Size: 66948
+MD5Sum: 105778f101aa06ef704dfbd643c7ce92
+SHA1: 9720d550dadb78cedb5680bb0ebd1987caa97932
+SHA256: 4275dda184b810406e2239569ca4254e1a83517b7ba737054fc3c3fcb065d441
+SHA512: 3ee49854e9b84e665078d35138d68716c80eb6164cfa21af1802d07fa32dcb80938af50a6bafabaf70c63f33bfb5b58214155322670977be75b67e34869cbeee
+
