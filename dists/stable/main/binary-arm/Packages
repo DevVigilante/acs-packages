@@ -30,6 +30,23 @@ SHA1: 8f25393151d8b409c4281ffcadf16a8b4e5b57ec
 SHA256: 6e3fe02c1b132a4d415028734437de72d1ff40ab748ceab64fc1a508bbba8ae3
 SHA512: 502f17aea90b8b5677fcbeb298f6b8d937c7396681965bd01fc80fb2c7076f19e1125d5e81f6a83472cc3c137efe31544dc892ea88e73fecd85ab2f3f9a277d4
 
+Package: c-ares
+Architecture: arm
+Installed-Size: 1008
+Maintainer: @termux
+Version: 1.34.6
+Homepage: https://c-ares.org/
+Breaks: c-ares-dev
+Depends: resolv-conf
+Replaces: c-ares-dev
+Description: Library for asynchronous DNS requests (including name resolves)
+Filename: dists/stable/main/binary-arm/c-ares_1.34.6_arm.deb
+Size: 183740
+MD5Sum: 8de6a2e02591b1225fc2df470ba42f24
+SHA1: 1b28b3d53f3325e711d02b1bcfc62b9131427c7c
+SHA256: 6761b35f59964168993a4fcbfe91133b39bb483a390c6a394e94c1eb2a3b7b7b
+SHA512: a837d1a91185e235608bb0c1521e1aab213dff03716b55a6c0a6c83405e68de695db1e7c95b56483d828441c982ca01d5ca870497a5231c710464e30d5368b5c
+
 Package: fontconfig-static
 Architecture: arm
 Installed-Size: 356
@@ -203,6 +220,21 @@ MD5Sum: 3493affc8082e7d2d04d05c4765a6684
 SHA1: 1495e22b2a040d4f955a6e2643fb4c209de451f7
 SHA256: c3748e0ccf6623b9ec93163d2e8798b456839b1c022979415c6a331e7f1cc136
 SHA512: d92727b319766414522a508c1e62cc0e0ec5d838b43e135986fc16b3b5ef7f23d78761846a69a348cfd0e596813ee4e59c393382850653d280371b35ad0bf677
+
+Package: icu-devtools
+Architecture: arm
+Installed-Size: 536
+Maintainer: @termux
+Version: 78.1
+Homepage: http://site.icu-project.org/home
+Depends: libicu (= 78.1)
+Description: Development utilities for International Components for Unicode
+Filename: dists/stable/main/binary-arm/icu-devtools_78.1_arm.deb
+Size: 166612
+MD5Sum: fefd559c8abada974d34eaa60e4d9197
+SHA1: a422c02a1fdedcbb2481c2a76d85637c84112c41
+SHA256: 4d3c7705f84c1f3b5088b2fe0d935dfe98ec98abeea9e6e4380aac480e3e4b2c
+SHA512: 998ea71deb15274bdeab11a27c9ca1611ace975188af70b96173ff3d86af8eae068e34b2ceca7faeb222d43b7ab2c28f585540d227f134be3e80d33308f3067c
 
 Package: libandroid-posix-semaphore-static
 Architecture: arm
@@ -579,6 +611,38 @@ MD5Sum: f634b77a12bbc5c22e02050e84d23655
 SHA1: 6ac6d25237561f018cf0cc439c1bfad02d542142
 SHA256: b6b98c8e384e53682132623fa14c551723814c30966de65ee811ba36a6ac7bc5
 SHA512: 030a54eddc9c5e36e17b3c7d500c5f550af4427e6fba0fc06595b54c45c74f0a1e97d61982879fd96a69ddd23dc81d93d34bdcfc5d3f1b2c5c188349609f4faf
+
+Package: libicu-static
+Architecture: arm
+Installed-Size: 42064
+Maintainer: @termux
+Version: 78.1
+Homepage: http://site.icu-project.org/home
+Depends: libicu (= 78.1)
+Description: Static libraries for libicu
+Filename: dists/stable/main/binary-arm/libicu-static_78.1_arm.deb
+Size: 9889156
+MD5Sum: b773a56fe814e17060a30737be9a3806
+SHA1: fedf04b38ab22ed4816b62e3ed8b0d8305c5684f
+SHA256: e766e96b64109e335d05c4e21af443acff4d5e03ed3a627f33c51f86d67f8b69
+SHA512: 02e3895d785d103dbebfdad161d3cad956830d465a451ab12a3b3f73aaf647ae6fe19713b4e237038eeb031d11a03abacefefeeccdafeff91d08c5f0d12e5650
+
+Package: libicu
+Architecture: arm
+Installed-Size: 41824
+Maintainer: @termux
+Version: 78.1
+Homepage: http://site.icu-project.org/home
+Breaks: libicu-dev
+Depends: libc++
+Replaces: libicu-dev
+Description: International Components for Unicode library
+Filename: dists/stable/main/binary-arm/libicu_78.1_arm.deb
+Size: 10043540
+MD5Sum: e2afd6335cc05523699b7e53dbf8f9be
+SHA1: 1611144c21b74418a6bb6440c5fef01ad37c46e2
+SHA256: f37ec10c1080ed13f596d01d2bc466cf83e246323d4f94ab2ea0df75656b637b
+SHA512: 347f8670d59609b6b76ea33b98d875f2522b3e6e55ff58c3cd2d4058d70eb8d74c91819835e1fe1541705594771b66f2413e8b32f0d372e9188ce083f60a48da
 
 Package: libidn2-static
 Architecture: arm
@@ -1164,11 +1228,11 @@ Homepage: https://invisible-island.net/ncurses/
 Depends: ncurses (= 6.5.20240831-3)
 Description: Static libraries for ncurses
 Filename: dists/stable/main/binary-arm/ncurses-static_6.5.20240831-3_arm.deb
-Size: 139360
-MD5Sum: 38a974836f718720eafd9a497eb22857
-SHA1: 0472796f3af253a92ada37802b71cdf4ffb7ae50
-SHA256: 48a433c6ea09c2e62163225c3ff1ee2296a417cf2d9a192d2fb5b7751b00a504
-SHA512: f2bdaa39a2026417a6c1602b89cd3701c6ca08b4939dff00eac29b31a00eb2a7ce655e08d25a1f2e4baac92e3dbbc9f2f0ebdf1de538ba3031d558dbeb0bae8b
+Size: 139232
+MD5Sum: 0b06389d5ed90b6d5d3325e6122f182e
+SHA1: de0c9e39a4d92a971846b95529e08adf27867cab
+SHA256: 909d4bff7b0593d285edb2ff59a0268d4c0b9bed81484f709f0ad9f2d8e578f3
+SHA512: ef5a591da49f2a95e1e8700be8d6653a52d2b51e33301885f0f75bfa3db472e2e3ce4f6f31637a93a4bf2f52542dd2a04686cb684e3630cd053986c2863de1ba
 
 Package: ncurses-ui-libs-static
 Architecture: arm
@@ -1179,11 +1243,11 @@ Homepage: https://invisible-island.net/ncurses/
 Depends: ncurses-ui-libs, ncurses (= 6.5.20240831-3)
 Description: Static libraries for terminal user interfaces based on ncurses
 Filename: dists/stable/main/binary-arm/ncurses-ui-libs-static_6.5.20240831-3_arm.deb
-Size: 34472
-MD5Sum: 1db725640e3d7c6831ec0b8906dd76cd
-SHA1: a9137f8e9baadc5450a9ff97a4b072d583d952fa
-SHA256: b1a3cd3a4ec469bb4c7855a124ab6889df57b5b746f8c643e9d831bd0b326770
-SHA512: 3bea4c81cce475d46bf7e70e32f9931783511f772b7e5b1d92f8421e266239e64db2712a9597a2f6b320ca3a555c32388cbbed82c8900aab79e6244934a18f75
+Size: 34448
+MD5Sum: 1b239549655dbbb745a9b6796263c996
+SHA1: 5414c2b17a0023edcd282a490e1fa4e5cc5a3af0
+SHA256: 081fbd5cc32796f5499a6f0f4070f603c980ce29b625168dc0d67c1b56a3fa71
+SHA512: b4cdb3defbf540ef932a97c4d358fb74682babec04ef836be754728a58620c976e1d25cb4846acfb32e727fdd8471a0f0c7bcc21627b3b75b0fc567dd307a14d
 
 Package: ncurses-ui-libs
 Architecture: arm
@@ -1247,6 +1311,25 @@ MD5Sum: afc2d38ea3625608608221df0b9f7a18
 SHA1: 53a1afc98bdf0b765ddce769e0ad799777a4d1e0
 SHA256: a45fc06796680a27501457d3ec3cf4987597b3191c2116e24a17ef671115b2ed
 SHA512: 8799a0a12656bbc00383076dc863314751b0c6d10a408394587a414f09479b3cbf2d94e61989b356be6897b216c6644692b81a2b6fef48244a9b9f7d4a66ba5b
+
+Package: nodejs-lts
+Architecture: arm
+Installed-Size: 52620
+Maintainer: Yaksh Bariya <thunder-coding@termux.dev>
+Version: 24.12.0
+Homepage: https://nodejs.org/
+Breaks: nodejs-dev
+Depends: libc++, openssl, c-ares, libicu, libsqlite, zlib
+Conflicts: nodejs-lts, nodejs-current
+Replaces: nodejs-current, nodejs-dev
+Suggests: clang, make, pkg-config, python
+Description: Open Source, cross-platform JavaScript runtime environment
+Filename: dists/stable/main/binary-arm/nodejs-lts_24.12.0_arm.deb
+Size: 10106836
+MD5Sum: bcc3a9301aa18cd8606513fef494042b
+SHA1: 8f04b8505e9b2e42b7adbb1c1d56fb7dbf5fc55b
+SHA256: e443d5f72af3a2d8e57f568ccd08e80d0220fd7f99e3e0380b4c5469a94e2e67
+SHA512: 6b1f904ecb41d77d8edceaf64f0914174df1e18fa0146a318cf68b0d8fe4c0bb386ace4c656980df57bcfd2d83b86942fa60dfed8d5669f690d9923c583edfaf
 
 Package: openssl-static
 Architecture: arm
@@ -1520,7 +1603,7 @@ SHA512: 6728f146a3ece70eaea65b88eefdf6c09abc4e5b8563a94aa2e7f829fe858ea515f81761
 
 Package: tcl
 Architecture: arm
-Installed-Size: 7056
+Installed-Size: 7060
 Maintainer: @termux
 Version: 8.6.14-1
 Homepage: https://www.tcl.tk/
@@ -1530,10 +1613,10 @@ Replaces: tcl-dev, tcl-static
 Description: Powerful but easy to learn dynamic programming language
 Filename: dists/stable/main/binary-arm/tcl_8.6.14-1_arm.deb
 Size: 2207328
-MD5Sum: 324c84f0d1a94588e9e78ffd04d83bce
-SHA1: 728d2d3ccc075606bbce226d1de12a37430c5513
-SHA256: 91f70ed27b0deae4e944427cae9082f23e1156f9a0b9b547fbd6bfc39d67dd93
-SHA512: 4882cafa5c5555c76c5633945f99410ea6fd62de529e4d8f28aeb1f4c2187b5110a6d508bf56d0982e150d37533cfb522c2e096f52f4b38ec32a5e611822a2ac
+MD5Sum: 3b7e2d9f2893a51f5770f11bf51f9416
+SHA1: 94bd3b2b3791c8f675b00cb6da3cc66c9c8cec5b
+SHA256: 4b815846248d8d2147b32390a90f4f9072c79f5e912b897ca98d25b91a176dfb
+SHA512: e0476ded87bc4d514407d652910645dcbe27ca8d899a1ae0bd1972b2ee16d4f8cc117d5c71dfd9fb26d51a821fc47aebaa7079ad18b8624d7db7191169700030
 
 Package: tk
 Architecture: arm
